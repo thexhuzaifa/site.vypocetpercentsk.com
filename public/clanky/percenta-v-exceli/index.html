@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ako počítať percentá v Exceli a Google Tabuľkách | Výpočet percent</title>
+<meta name="description" content="Vzorce na percentá v Exceli a Google Tabuľkách: podiel z celku, percentuálna zmena, pripočítanie a odpočítanie percent, DPH a formát buniek.">
+<link rel="canonical" href="https://vypocetpercentsk.com/clanky/percenta-v-exceli/">
+<meta name="theme-color" content="#1e40af" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
+<meta property="og:site_name" content="Výpočet percent">
+<meta property="og:locale" content="sk_SK">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Ako počítať percentá v Exceli a Google Tabuľkách">
+<meta property="og:description" content="Vzorce na percentá v Exceli a Google Tabuľkách: podiel z celku, percentuálna zmena, pripočítanie a odpočítanie percent, DPH a formát buniek.">
+<meta property="og:url" content="https://vypocetpercentsk.com/clanky/percenta-v-exceli/">
+<meta property="og:image" content="https://vypocetpercentsk.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="/assets/style.css?v=a6be3817">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Ako počítať percentá v Exceli a Google Tabuľkách","description":"Vzorce na percentá v Exceli a Google Tabuľkách: podiel z celku, percentuálna zmena, pripočítanie a odpočítanie percent, DPH a formát buniek.","inLanguage":"sk-SK","datePublished":"2026-12-29","dateModified":"2026-12-29","image":"https://vypocetpercentsk.com/assets/og-image.png","author":{"@type":"Organization","name":"Redakcia Výpočet percent","url":"https://vypocetpercentsk.com/o-nas/"},"publisher":{"@type":"Organization","name":"Výpočet percent","url":"https://vypocetpercentsk.com","logo":{"@type":"ImageObject","url":"https://vypocetpercentsk.com/assets/apple-touch-icon.png"}},"mainEntityOfPage":"https://vypocetpercentsk.com/clanky/percenta-v-exceli/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Domov","item":"https://vypocetpercentsk.com/"},{"@type":"ListItem","position":2,"name":"Články","item":"https://vypocetpercentsk.com/clanky/"},{"@type":"ListItem","position":3,"name":"Ako počítať percentá v Exceli a Google Tabuľkách","item":"https://vypocetpercentsk.com/clanky/percenta-v-exceli/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Ako v Exceli vypočítam, koľko percent je jedno číslo z druhého?","acceptedAnswer":{"@type":"Answer","text":"Vydeľte časť celkom, napríklad =A2/B2, a bunku naformátujte ako percentá."}},{"@type":"Question","name":"Ako zaokrúhlim percentá v tabuľke?","acceptedAnswer":{"@type":"Answer","text":"Najjednoduchšie je upraviť počet zobrazených desatinných miest. Ak potrebujete zaokrúhlenú hodnotu aj na ďalší výpočet, použite funkciu na zaokrúhľovanie (v anglickom Exceli ROUND)."}},{"@type":"Question","name":"Fungujú tieto vzorce aj v LibreOffice Calc?","acceptedAnswer":{"@type":"Answer","text":"Áno. Základné operácie s percentami sú rovnaké vo všetkých bežných tabuľkových procesoroch."}}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#obsah">Preskočiť na obsah</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/" aria-label="Výpočet percent, úvodná stránka"><svg class="logo-mark" viewBox="0 0 40 40" width="36" height="36" aria-hidden="true" focusable="false">
+  <rect width="40" height="40" rx="10" fill="currentColor"/>
+  <circle cx="13" cy="13" r="4.5" fill="none" stroke="#fff" stroke-width="3"/>
+  <circle cx="27" cy="27" r="4.5" fill="none" stroke="#fff" stroke-width="3"/>
+  <path d="M28 9 12 31" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/>
+</svg><span>Výpočet<b>percent</b></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="menu-icon" aria-hidden="true"></span><span class="visually-hidden">Menu</span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Hlavná navigácia"><ul><li><a href="/">Kalkulačky</a></li><li><a href="/clanky/" aria-current="page">Články</a></li><li><a href="/kalkulacka-dph/">Kalkulačka DPH</a></li><li><a href="/o-nas/">O nás</a></li></ul></nav>
+  </div>
+</header>
+<main id="obsah">
+<div class="container">
+<nav class="breadcrumbs" aria-label="Omrvinková navigácia"><ol><li><a href="/">Domov</a></li><li><a href="/clanky/">Články</a></li><li aria-current="page">Ako počítať percentá v Exceli a Google Tabuľkách</li></ol></nav>
+<div class="article-layout">
+<article class="prose">
+  <header class="article-header">
+    <span class="badge">Nástroje</span>
+    <h1>Ako počítať percentá v Exceli a Google Tabuľkách</h1>
+    <p class="article-meta">
+      <span>Autor: <a href="/o-nas/">Redakcia Výpočet percent</a></span>
+      <span>Publikované <time datetime="2026-12-29">29. decembra 2026</time></span>
+      
+      <span>2 min čítania</span>
+    </p>
+    <p class="lead">Tabuľkový procesor vypočíta percentá za vás, ak mu dáte správny vzorec a bunke správny formát. Tu sú vzorce, ktoré pokryjú väčšinu bežných úloh v Exceli aj v Google Tabuľkách.</p>
+  </header>
+  <details class="toc" open>
+    <summary>Obsah článku</summary>
+    <ol><li><a href="#ako-tabulka-chape-percenta">Ako tabuľka chápe percentá</a></li><li><a href="#podiel-z-celku">Podiel z celku</a></li><li><a href="#percentualna-zmena">Percentuálna zmena</a></li><li><a href="#pripocitanie-a-odpocitanie-percent">Pripočítanie a odpočítanie percent</a></li><li><a href="#kolko-je-x-z-cisla">Koľko je X % z čísla</a></li><li><a href="#dph-v-tabulke">DPH v tabuľke</a></li><li><a href="#caste-problemy">Časté problémy</a></li><li><a href="#caste-otazky">Časté otázky</a></li><li><a href="#zdroje">Zdroje</a></li></ol>
+  </details>
+  
+<h2 id="ako-tabulka-chape-percenta">Ako tabuľka chápe percentá</h2>
+<p>Excel aj Google Tabuľky ukladajú percentá ako desatinné čísla. Ak do bunky napíšete <code>15%</code>, uloží sa hodnota 0,15 a zobrazí sa ako 15 %. Percentuálny formát teda iba mení zobrazenie: hodnotu vynásobí stovkou a pridá znak %.</p>
+<ul>
+  <li><strong>Excel:</strong> na karte Domov kliknite v skupine Číslo na tlačidlo <code>%</code> (Štýl percent). Počet desatinných miest upravíte tlačidlami vedľa neho.</li>
+  <li><strong>Google Tabuľky:</strong> v ponuke Formát zvoľte Číslo a potom Percentá, alebo použite tlačidlo <code>%</code> na paneli nástrojov.</li>
+</ul>
+<div class="note"><p>V slovenskom nastavení sa ako desatinný oddeľovač používa čiarka a ako oddeľovač argumentov funkcií bodkočiarka. Vzorce nižšie používajú iba základné operácie, takže fungujú v každom jazykovom nastavení.</p></div>
+
+<h2 id="podiel-z-celku">Podiel z celku</h2>
+<p>V bunke A2 je časť, v B2 celok. Do C2 zadajte:</p>
+<div class="formula"><p><code>=A2/B2</code></p></div>
+<p>a bunku naformátujte ako percentá. Napríklad 42 / 50 sa zobrazí ako 84 %. Rovnaký príklad uvádza aj pomocník Microsoftu.</p>
+<p>Ak majú všetky riadky rovnaký celok (napríklad súčet v bunke B10), použite absolútny odkaz so znakom dolára, aby sa pri kopírovaní vzorca nemenil:</p>
+<div class="formula"><p><code>=B2/$B$10</code></p></div>
+
+<h2 id="percentualna-zmena">Percentuálna zmena</h2>
+<p>Pôvodná hodnota je v A2, nová v B2:</p>
+<div class="formula"><p><code>=(B2-A2)/A2</code></p></div>
+<p>Pri formáte percent sa nárast zobrazí kladne a pokles záporne. Napríklad z 2 342 na 2 500 je to 6,75 %. Ak môže byť pôvodná hodnota nulová, ošetrite chybu delenia nulou funkciou IFERROR (v slovenskom Exceli môže mať funkcia lokalizovaný názov).</p>
+
+<h2 id="pripocitanie-a-odpocitanie-percent">Pripočítanie a odpočítanie percent</h2>
+<p>Hodnota je v A2, percento v B2 (napríklad 8 %):</p>
+<div class="formula">
+  <p>zvýšenie: <code>=A2*(1+B2)</code></p>
+  <p>zníženie: <code>=A2*(1-B2)</code></p>
+</div>
+<p>Ak percento v B2 nie je vo formáte percent, ale ako obyčajné číslo 8, použite <code>=A2*(1+B2/100)</code>.</p>
+
+<h2 id="kolko-je-x-z-cisla">Koľko je X % z čísla</h2>
+<div class="formula"><p><code>=A2*B2</code></p></div>
+<p>kde A2 je základ a B2 percento vo formáte percent. Bez percentuálneho formátu: <code>=A2*B2/100</code>.</p>
+
+<h2 id="dph-v-tabulke">DPH v tabuľke</h2>
+<p>Sadzbu DPH (napríklad 23 %) si dajte do samostatnej bunky, napríklad F1, a odkazujte na ňu absolútne. Pri zmene sadzby tak upravíte jedinú bunku.</p>
+<div class="table-wrap">
+<table>
+  <caption>Vzorce pre DPH (sadzba v bunke F1, suma v A2)</caption>
+  <thead><tr><th>Úloha</th><th>Vzorec</th></tr></thead>
+  <tbody>
+    <tr><td>DPH zo sumy bez DPH</td><td><code>=A2*$F$1</code></td></tr>
+    <tr><td>Cena s DPH</td><td><code>=A2*(1+$F$1)</code></td></tr>
+    <tr><td>Základ zo sumy s DPH</td><td><code>=A2/(1+$F$1)</code></td></tr>
+    <tr><td>DPH zo sumy s DPH</td><td><code>=A2-A2/(1+$F$1)</code></td></tr>
+  </tbody>
+</table>
+</div>
+<p>Vysvetlenie výpočtu nájdete v článku <a href="/clanky/vypocet-dph/">Výpočet DPH na Slovensku</a>.</p>
+
+<h2 id="caste-problemy">Časté problémy</h2>
+<ul>
+  <li><strong>Zobrazuje sa 1500 % namiesto 15 %.</strong> Do bunky ste zadali 15 a potom ju naformátovali ako percentá. Zadajte 15 % alebo 0,15.</li>
+  <li><strong>Výsledok sa nezmenil po zmene čísla.</strong> Skontrolujte, či máte zapnutý automatický výpočet a či bunka neobsahuje text.</li>
+  <li><strong>Pri kopírovaní vzorca sa posúva celok.</strong> Použite absolútny odkaz ($B$10).</li>
+  <li><strong>Vzorec sa zobrazuje ako text.</strong> Bunka má formát Text. Zmeňte formát na Všeobecný a vzorec zadajte znova.</li>
+</ul>
+
+  <h2 id="caste-otazky">Časté otázky</h2>
+<div class="faq"><details><summary>Ako v Exceli vypočítam, koľko percent je jedno číslo z druhého?</summary><p>Vydeľte časť celkom, napríklad =A2/B2, a bunku naformátujte ako percentá.</p></details><details><summary>Ako zaokrúhlim percentá v tabuľke?</summary><p>Najjednoduchšie je upraviť počet zobrazených desatinných miest. Ak potrebujete zaokrúhlenú hodnotu aj na ďalší výpočet, použite funkciu na zaokrúhľovanie (v anglickom Exceli ROUND).</p></details><details><summary>Fungujú tieto vzorce aj v LibreOffice Calc?</summary><p>Áno. Základné operácie s percentami sú rovnaké vo všetkých bežných tabuľkových procesoroch.</p></details></div>
+  <h2 id="zdroje">Zdroje</h2>
+<ul class="sources"><li><a href="https://support.microsoft.com/en-us/excel/calculate-percentages" rel="noopener" target="_blank">Microsoft Support: Calculate percentages</a></li><li><a href="https://support.microsoft.com/excel/format-numbers-as-percentages-in-excel" rel="noopener" target="_blank">Microsoft Support: Format numbers as percentages in Excel</a></li><li><a href="https://support.google.com/docs/answer/56470?hl=en" rel="noopener" target="_blank">Google Docs Editors Help: Format numbers in a spreadsheet</a></li></ul>
+<p class="muted">Údaje sme skontrolovali 29. decembra 2026. Ak nájdete chybu, napíšte nám cez stránku <a href="/kontakt/">Kontakt</a>.</p>
+  <div class="author-box">
+    <div class="card-icon" aria-hidden="true">%</div>
+    <p><strong>Redakcia Výpočet percent</strong><br>Píšeme návody na počítanie percent v slovenčine. Každý príklad prepočítavame a údaje, ktoré sa menia, overujeme v oficiálnych zdrojoch. Viac v <a href="/redakcne-zasady/">redakčných zásadách</a>.</p>
+  </div>
+  <h2 id="suvisiace-clanky">Súvisiace články</h2><ul class="card-grid"><li><article class="card">
+    <span class="badge">Základy</span>
+    <h3><a href="/clanky/kolko-percent-je-cislo-z-cisla/">Koľko percent je číslo z čísla: postup a príklady</a></h3>
+    <p>Ako zistiť, koľko percent tvorí jedno číslo z druhého. Vzorec, zaokrúhľovanie, výsledky testov, podiely v rozpočte a časté chyby.</p>
+    <p class="meta">2 min čítania · aktualizované 29. decembra 2026</p>
+  </article></li><li><article class="card">
+    <span class="badge">Dane</span>
+    <h3><a href="/clanky/vypocet-dph/">Výpočet DPH na Slovensku: cena s DPH a bez DPH (23 %, 19 %, 5 %)</a></h3>
+    <p>Ako pripočítať DPH k cene a ako vypočítať základ a daň zo sumy s DPH. Aktuálne sadzby DPH na Slovensku, vzorce, tabuľka koeficientov a príklady.</p>
+    <p class="meta">3 min čítania · aktualizované 29. decembra 2026</p>
+  </article></li><li><article class="card">
+    <span class="badge">Zmeny v %</span>
+    <h3><a href="/clanky/percentualny-narast-a-pokles/">Percentuálna zmena: ako vypočítať nárast a pokles v %</a></h3>
+    <p>Vzorec na percentuálny nárast a pokles, riešené príklady s cenami a mzdami, rozdiel medzi zmenou o % a na % a najčastejšie omyly.</p>
+    <p class="meta">2 min čítania · aktualizované 29. decembra 2026</p>
+  </article></li></ul>
+</article>
+<aside class="article-aside" aria-label="Doplnkový obsah">
+  <div class="aside-box">
+    <h2>Rýchle kalkulačky</h2>
+    <ul>
+      <li><a href="/#kalkulacky">Percentá z čísla</a></li>
+      <li><a href="/#kalkulacky">Percentuálna zmena</a></li>
+      <li><a href="/#kalkulacky">Kalkulačka zľavy</a></li>
+      <li><a href="/kalkulacka-dph/">Kalkulačka DPH</a></li>
+    </ul>
+  </div>
+  <div class="aside-box">
+    <h2>Ďalšie články</h2>
+    <ul><li><a href="/clanky/ako-vypocitat-percenta/">Ako vypočítať percentá: vzorec, postup a príklady</a></li><li><a href="/clanky/vypocet-zlavy/">Výpočet zľavy: cena po zľave a koľko ušetríte</a></li><li><a href="/clanky/spatny-vypocet-percent/">Spätný výpočet percent: aká bola pôvodná cena</a></li><li><a href="/clanky/percenta-vs-percentualne-body/">Percentá a percentuálne body: aký je rozdiel</a></li><li><a href="/clanky/jednoduche-a-zlozene-urocenie/">Jednoduché a zložené úročenie: výpočet úrokov v percentách</a></li></ul>
+  </div>
+</aside>
+</div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand brand-footer" href="/"><svg class="logo-mark" viewBox="0 0 40 40" width="36" height="36" aria-hidden="true" focusable="false">
+  <rect width="40" height="40" rx="10" fill="currentColor"/>
+  <circle cx="13" cy="13" r="4.5" fill="none" stroke="#fff" stroke-width="3"/>
+  <circle cx="27" cy="27" r="4.5" fill="none" stroke="#fff" stroke-width="3"/>
+  <path d="M28 9 12 31" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/>
+</svg><span>Výpočet<b>percent</b></span></a>
+      <p class="muted">Kalkulačky a návody na počítanie percent v slovenčine. Výsledky slúžia na orientáciu; pri daniach a zmluvách sa riaďte platnými predpismi a dokladmi.</p>
+    </div>
+    <div>
+      <h2 class="footer-title">Obsah</h2>
+      <ul>
+        <li><a href="/">Percentuálne kalkulačky</a></li>
+        <li><a href="/clanky/">Všetky články</a></li>
+        <li><a href="/kalkulacka-dph/">Kalkulačka DPH</a></li>
+        <li><a href="/mapa-stranky/">Mapa stránky</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer-title">O stránke</h2>
+      <ul>
+        <li><a href="/o-nas/">O nás</a></li>
+        <li><a href="/redakcne-zasady/">Redakčné zásady</a></li>
+        <li><a href="/kontakt/">Kontakt</a></li>
+        <li><a href="/ochrana-osobnych-udajov/">Ochrana osobných údajov</a></li>
+        <li><a href="/podmienky-pouzivania/">Podmienky používania</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 VýpočetPercent. Obsah naposledy skontrolovaný 29. decembra 2026.</p>
+  </div>
+</footer>
+<script src="/assets/app.js?v=a6be3817" defer></script>
+</body>
+</html>

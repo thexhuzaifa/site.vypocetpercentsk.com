@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Postupné percentuálne zmeny a CAGR | Výpočet percent</title>
+<meta name="description" content="Prečo +10 % a −10 % nie je nula, ako spojiť viac percentuálnych zmien za sebou a ako vypočítať priemerné ročné tempo rastu (CAGR).">
+<link rel="canonical" href="https://vypocetpercentsk.com/clanky/postupne-percentualne-zmeny/">
+<meta name="theme-color" content="#1e40af" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
+<meta property="og:site_name" content="Výpočet percent">
+<meta property="og:locale" content="sk_SK">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Postupné percentuálne zmeny a CAGR">
+<meta property="og:description" content="Prečo +10 % a −10 % nie je nula, ako spojiť viac percentuálnych zmien za sebou a ako vypočítať priemerné ročné tempo rastu (CAGR).">
+<meta property="og:url" content="https://vypocetpercentsk.com/clanky/postupne-percentualne-zmeny/">
+<meta property="og:image" content="https://vypocetpercentsk.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="/assets/style.css?v=a6be3817">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Postupné percentuálne zmeny a priemerná ročná zmena (CAGR)","description":"Prečo +10 % a −10 % nie je nula, ako spojiť viac percentuálnych zmien za sebou a ako vypočítať priemerné ročné tempo rastu (CAGR).","inLanguage":"sk-SK","datePublished":"2026-12-29","dateModified":"2026-12-29","image":"https://vypocetpercentsk.com/assets/og-image.png","author":{"@type":"Organization","name":"Redakcia Výpočet percent","url":"https://vypocetpercentsk.com/o-nas/"},"publisher":{"@type":"Organization","name":"Výpočet percent","url":"https://vypocetpercentsk.com","logo":{"@type":"ImageObject","url":"https://vypocetpercentsk.com/assets/apple-touch-icon.png"}},"mainEntityOfPage":"https://vypocetpercentsk.com/clanky/postupne-percentualne-zmeny/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Domov","item":"https://vypocetpercentsk.com/"},{"@type":"ListItem","position":2,"name":"Články","item":"https://vypocetpercentsk.com/clanky/"},{"@type":"ListItem","position":3,"name":"Postupné percentuálne zmeny a priemerná ročná zmena (CAGR)","item":"https://vypocetpercentsk.com/clanky/postupne-percentualne-zmeny/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Ak cena klesne o 20 % a potom stúpne o 20 %, aká bude?","acceptedAnswer":{"@type":"Answer","text":"O 4 % nižšia ako pôvodne, pretože 0,8 × 1,2 = 0,96."}},{"@type":"Question","name":"Záleží na poradí zmien?","acceptedAnswer":{"@type":"Answer","text":"Nie. Násobenie je zameniteľné, takže +10 % a potom −10 % vyjde rovnako ako −10 % a potom +10 %."}},{"@type":"Question","name":"Aký je rozdiel medzi CAGR a priemerným rastom?","acceptedAnswer":{"@type":"Answer","text":"CAGR je geometrický priemer a zohľadňuje, že sa zmeny násobia. Aritmetický priemer ročných zmien ho zvyčajne nadhodnocuje."}}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#obsah">Preskočiť na obsah</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/" aria-label="Výpočet percent, úvodná stránka"><svg class="logo-mark" viewBox="0 0 40 40" width="36" height="36" aria-hidden="true" focusable="false">
+  <rect width="40" height="40" rx="10" fill="currentColor"/>
+  <circle cx="13" cy="13" r="4.5" fill="none" stroke="#fff" stroke-width="3"/>
+  <circle cx="27" cy="27" r="4.5" fill="none" stroke="#fff" stroke-width="3"/>
+  <path d="M28 9 12 31" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/>
+</svg><span>Výpočet<b>percent</b></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="menu-icon" aria-hidden="true"></span><span class="visually-hidden">Menu</span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Hlavná navigácia"><ul><li><a href="/">Kalkulačky</a></li><li><a href="/clanky/" aria-current="page">Články</a></li><li><a href="/kalkulacka-dph/">Kalkulačka DPH</a></li><li><a href="/o-nas/">O nás</a></li></ul></nav>
+  </div>
+</header>
+<main id="obsah">
+<div class="container">
+<nav class="breadcrumbs" aria-label="Omrvinková navigácia"><ol><li><a href="/">Domov</a></li><li><a href="/clanky/">Články</a></li><li aria-current="page">Postupné percentuálne zmeny a priemerná ročná zmena (CAGR)</li></ol></nav>
+<div class="article-layout">
+<article class="prose">
+  <header class="article-header">
+    <span class="badge">Zmeny v %</span>
+    <h1>Postupné percentuálne zmeny a priemerná ročná zmena (CAGR)</h1>
+    <p class="article-meta">
+      <span>Autor: <a href="/o-nas/">Redakcia Výpočet percent</a></span>
+      <span>Publikované <time datetime="2026-12-29">29. decembra 2026</time></span>
+      
+      <span>3 min čítania</span>
+    </p>
+    <p class="lead">Ceny, mzdy aj investície sa menia postupne, rok po roku. Percentuálne zmeny za sebou sa však nesčítavajú, ale násobia. Tu je postup, ako ich správne spojiť a ako z nich získať priemerné ročné tempo.</p>
+  </header>
+  <details class="toc" open>
+    <summary>Obsah článku</summary>
+    <ol><li><a href="#zmeny-sa-nasobia-nie-scitavaju">Zmeny sa násobia, nie sčítavajú</a></li><li><a href="#preco-10-a-10-nie-je-nula">Prečo +10 % a −10 % nie je nula</a></li><li><a href="#opakovany-rast">Opakovaný rast</a></li><li><a href="#rozne-zmeny-za-sebou">Rôzne zmeny za sebou</a></li><li><a href="#priemerna-rocna-zmena-cagr">Priemerná ročná zmena (CAGR)</a></li><li><a href="#kde-sa-to-pouziva">Kde sa to používa</a></li><li><a href="#caste-otazky">Časté otázky</a></li><li><a href="#zdroje">Zdroje</a></li></ol>
+  </details>
+  
+<h2 id="zmeny-sa-nasobia-nie-scitavaju">Zmeny sa násobia, nie sčítavajú</h2>
+<p>Každú percentuálnu zmenu prepíšte na koeficient (násobiteľ):</p>
+<ul>
+  <li>nárast o p % → koeficient 1 + p/100 (napríklad +10 % → 1,10),</li>
+  <li>pokles o p % → koeficient 1 − p/100 (napríklad −10 % → 0,90).</li>
+</ul>
+<p>Celkovú zmenu dostanete vynásobením všetkých koeficientov:</p>
+<div class="formula">
+  <p><span class="f">celkový koeficient = k₁ × k₂ × … × kₙ</span></p>
+  <p><span class="f">celková zmena v % = (celkový koeficient − 1) × 100</span></p>
+</div>
+
+<h2 id="preco-10-a-10-nie-je-nula">Prečo +10 % a −10 % nie je nula</h2>
+<div class="example">
+  <strong>Príklad</strong>
+  <p>Akcia stojí 100 €. Prvý deň stúpne o 10 % na 110 €, druhý deň klesne o 10 %. Pokles sa počíta zo 110 €, teda o 11 €. Konečná cena je <strong>99 €</strong>.</p>
+  <p>Koeficientmi: 1,10 × 0,90 = 0,99, teda celková zmena −1 %.</p>
+</div>
+<p>Čím sú zmeny väčšie, tým je rozdiel výraznejší. Po náraste o 50 % a poklese o 50 % zostane zo 100 € iba 75 €. Po poklese o 50 % treba nárast o 100 %, aby ste sa vrátili na pôvodnú hodnotu.</p>
+<div class="table-wrap">
+<table>
+  <caption>Aký nárast treba na vyrovnanie poklesu</caption>
+  <thead><tr><th>Pokles</th><th>Potrebný nárast na návrat</th></tr></thead>
+  <tbody>
+    <tr><td>−10 %</td><td>+11,1 %</td></tr>
+    <tr><td>−20 %</td><td>+25 %</td></tr>
+    <tr><td>−25 %</td><td>+33,3 %</td></tr>
+    <tr><td>−33,3 %</td><td>+50 %</td></tr>
+    <tr><td>−50 %</td><td>+100 %</td></tr>
+    <tr><td>−75 %</td><td>+300 %</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2 id="opakovany-rast">Opakovaný rast</h2>
+<p>Ak hodnota rastie o 10 % tri roky po sebe, celkový rast nie je 30 %, ale 1,1 × 1,1 × 1,1 = 1,331, teda <strong>33,1 %</strong>. Tento efekt je základom zloženého úročenia, o ktorom píšeme v článku <a href="/clanky/jednoduche-a-zlozene-urocenie/">Jednoduché a zložené úročenie</a>.</p>
+<p>Opačne pri poklese: päť rokov po sebe −10 % nie je −50 %, ale 0,9<sup>5</sup> ≈ 0,5905, teda pokles o približne <strong>40,95 %</strong>.</p>
+
+<h2 id="rozne-zmeny-za-sebou">Rôzne zmeny za sebou</h2>
+<div class="example">
+  <strong>Príklad s cenami</strong>
+  <p>Ceny stúpli v prvom roku o 5 %, v druhom o 3 % a v treťom o 8 %. O koľko stúpli spolu?</p>
+  <p>1,05 × 1,03 × 1,08 = 1,16802, teda o <strong>16,80 %</strong>, nie o 16 %.</p>
+</div>
+
+<h2 id="priemerna-rocna-zmena-cagr">Priemerná ročná zmena (CAGR)</h2>
+<p>Ak poznáte iba počiatočnú a konečnú hodnotu, priemerné ročné tempo zmeny vypočítate ako geometrický priemer. V angličtine sa označuje CAGR (compound annual growth rate):</p>
+<div class="formula">
+  <p><span class="f">CAGR = (konečná / počiatočná)<sup>1/n</sup> − 1</span></p>
+</div>
+<p>kde n je počet rokov. Výsledok vynásobte stovkou, aby ste dostali percentá.</p>
+<div class="example">
+  <strong>Príklad</strong>
+  <p>Hodnota sporenia stúpla za 5 rokov z 10 000 € na 14 000 €. Celkový rast je 40 %.</p>
+  <p>CAGR = (14 000 / 10 000)<sup>1/5</sup> − 1 = 1,4<sup>0,2</sup> − 1 ≈ 0,0696, teda <strong>6,96 % ročne</strong>.</p>
+  <p>Jednoduchý priemer 40 % / 5 = 8 % by bol nadhodnotený: 10 000 × 1,08<sup>5</sup> ≈ 14 693 €, nie 14 000 €.</p>
+</div>
+<section class="calc" data-calc="cagr">
+  <h3 class="calc-title">Priemerná ročná zmena (CAGR)</h3>
+  <p class="calc-intro">Priemerné tempo rastu alebo poklesu za viac rokov.</p>
+  <form class="calc-form" novalidate onsubmit="return false">
+    <div class="fields"><div class="field">
+    <label for="f44-a">Počiatočná hodnota</label>
+    <div class="input-wrap">
+      <input id="f44-a" name="a" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="10000">
+      
+    </div>
+  </div><div class="field">
+    <label for="f45-b">Konečná hodnota</label>
+    <div class="input-wrap">
+      <input id="f45-b" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="14000">
+      
+    </div>
+  </div><div class="field">
+    <label for="f46-n">Počet rokov</label>
+    <div class="input-wrap">
+      <input id="f46-n" name="n" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="5">
+      
+    </div>
+  </div></div>
+    <output class="calc-result" aria-live="polite"><span class="placeholder">Zadajte čísla a výsledok sa zobrazí hneď.</span></output>
+  </form>
+</section>
+<p>Pri troch rokoch s rastom 5 %, 3 % a 8 % je priemerná ročná zmena 1,16802<sup>1/3</sup> − 1 ≈ 5,31 %. Aritmetický priemer (5,33 %) je tu podobný, no pri väčších výkyvoch sa oba priemery výrazne líšia.</p>
+
+<h2 id="kde-sa-to-pouziva">Kde sa to používa</h2>
+<ul>
+  <li><strong>Inflácia:</strong> kumulovaná inflácia za viac rokov je súčin ročných koeficientov.</li>
+  <li><strong>Investície:</strong> výnosy fondov sa porovnávajú cez priemerný ročný výnos, nie súčet ročných výnosov.</li>
+  <li><strong>Firmy a štatistika:</strong> priemerné tempo rastu tržieb, obyvateľstva či HDP.</li>
+  <li><strong>Mzdy:</strong> či rast mzdy za niekoľko rokov dobehol rast cien.</li>
+</ul>
+<div class="note"><p>Pri hodnotení investícií pamätajte, že minulé výnosy nezaručujú budúce. Priemerné tempo nehovorí nič o výkyvoch počas obdobia.</p></div>
+
+  <h2 id="caste-otazky">Časté otázky</h2>
+<div class="faq"><details><summary>Ak cena klesne o 20 % a potom stúpne o 20 %, aká bude?</summary><p>O 4 % nižšia ako pôvodne, pretože 0,8 × 1,2 = 0,96.</p></details><details><summary>Záleží na poradí zmien?</summary><p>Nie. Násobenie je zameniteľné, takže +10 % a potom −10 % vyjde rovnako ako −10 % a potom +10 %.</p></details><details><summary>Aký je rozdiel medzi CAGR a priemerným rastom?</summary><p>CAGR je geometrický priemer a zohľadňuje, že sa zmeny násobia. Aritmetický priemer ročných zmien ho zvyčajne nadhodnocuje.</p></details></div>
+  <h2 id="zdroje">Zdroje</h2>
+<ul class="sources"><li><a href="https://ec.europa.eu/eurostat/statistics-explained/index.php/Glossary:Percentage_change" rel="noopener" target="_blank">Eurostat: Glossary – Percentage change</a></li><li><a href="https://www.investopedia.com/terms/c/cagr.asp" rel="noopener" target="_blank">Investopedia: Compound Annual Growth Rate (CAGR)</a></li><li><a href="https://www.financnykompas.sk/clanok/zlozene-urocenie" rel="noopener" target="_blank">Finančný kompas: Zložené úročenie</a></li></ul>
+<p class="muted">Údaje sme skontrolovali 29. decembra 2026. Ak nájdete chybu, napíšte nám cez stránku <a href="/kontakt/">Kontakt</a>.</p>
+  <div class="author-box">
+    <div class="card-icon" aria-hidden="true">%</div>
+    <p><strong>Redakcia Výpočet percent</strong><br>Píšeme návody na počítanie percent v slovenčine. Každý príklad prepočítavame a údaje, ktoré sa menia, overujeme v oficiálnych zdrojoch. Viac v <a href="/redakcne-zasady/">redakčných zásadách</a>.</p>
+  </div>
+  <h2 id="suvisiace-clanky">Súvisiace články</h2><ul class="card-grid"><li><article class="card">
+    <span class="badge">Zmeny v %</span>
+    <h3><a href="/clanky/percentualny-narast-a-pokles/">Percentuálna zmena: ako vypočítať nárast a pokles v %</a></h3>
+    <p>Vzorec na percentuálny nárast a pokles, riešené príklady s cenami a mzdami, rozdiel medzi zmenou o % a na % a najčastejšie omyly.</p>
+    <p class="meta">2 min čítania · aktualizované 29. decembra 2026</p>
+  </article></li><li><article class="card">
+    <span class="badge">Financie</span>
+    <h3><a href="/clanky/jednoduche-a-zlozene-urocenie/">Jednoduché a zložené úročenie: výpočet úrokov v percentách</a></h3>
+    <p>Ako vypočítať úrok z vkladu alebo úveru. Vzorce pre jednoduché a zložené úročenie, vplyv frekvencie pripisovania, pravidlo 72 a daň z úrokov.</p>
+    <p class="meta">3 min čítania · aktualizované 29. decembra 2026</p>
+  </article></li><li><article class="card">
+    <span class="badge">Zmeny v %</span>
+    <h3><a href="/clanky/spatny-vypocet-percent/">Spätný výpočet percent: aká bola pôvodná cena</a></h3>
+    <p>Ako zistiť pôvodnú hodnotu pred zľavou, zdražením alebo pripočítaním percent. Vzorec, riešené príklady a najčastejšia chyba pri spätnom výpočte.</p>
+    <p class="meta">2 min čítania · aktualizované 29. decembra 2026</p>
+  </article></li></ul>
+</article>
+<aside class="article-aside" aria-label="Doplnkový obsah">
+  <div class="aside-box">
+    <h2>Rýchle kalkulačky</h2>
+    <ul>
+      <li><a href="/#kalkulacky">Percentá z čísla</a></li>
+      <li><a href="/#kalkulacky">Percentuálna zmena</a></li>
+      <li><a href="/#kalkulacky">Kalkulačka zľavy</a></li>
+      <li><a href="/kalkulacka-dph/">Kalkulačka DPH</a></li>
+    </ul>
+  </div>
+  <div class="aside-box">
+    <h2>Ďalšie články</h2>
+    <ul><li><a href="/clanky/ako-vypocitat-percenta/">Ako vypočítať percentá: vzorec, postup a príklady</a></li><li><a href="/clanky/kolko-percent-je-cislo-z-cisla/">Koľko percent je číslo z čísla: postup a príklady</a></li><li><a href="/clanky/vypocet-zlavy/">Výpočet zľavy: cena po zľave a koľko ušetríte</a></li><li><a href="/clanky/vypocet-dph/">Výpočet DPH na Slovensku: cena s DPH a bez DPH (23 %, 19 %, 5 %)</a></li><li><a href="/clanky/percenta-vs-percentualne-body/">Percentá a percentuálne body: aký je rozdiel</a></li></ul>
+  </div>
+</aside>
+</div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand brand-footer" href="/"><svg class="logo-mark" viewBox="0 0 40 40" width="36" height="36" aria-hidden="true" focusable="false">
+  <rect width="40" height="40" rx="10" fill="currentColor"/>
+  <circle cx="13" cy="13" r="4.5" fill="none" stroke="#fff" stroke-width="3"/>
+  <circle cx="27" cy="27" r="4.5" fill="none" stroke="#fff" stroke-width="3"/>
+  <path d="M28 9 12 31" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/>
+</svg><span>Výpočet<b>percent</b></span></a>
+      <p class="muted">Kalkulačky a návody na počítanie percent v slovenčine. Výsledky slúžia na orientáciu; pri daniach a zmluvách sa riaďte platnými predpismi a dokladmi.</p>
+    </div>
+    <div>
+      <h2 class="footer-title">Obsah</h2>
+      <ul>
+        <li><a href="/">Percentuálne kalkulačky</a></li>
+        <li><a href="/clanky/">Všetky články</a></li>
+        <li><a href="/kalkulacka-dph/">Kalkulačka DPH</a></li>
+        <li><a href="/mapa-stranky/">Mapa stránky</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer-title">O stránke</h2>
+      <ul>
+        <li><a href="/o-nas/">O nás</a></li>
+        <li><a href="/redakcne-zasady/">Redakčné zásady</a></li>
+        <li><a href="/kontakt/">Kontakt</a></li>
+        <li><a href="/ochrana-osobnych-udajov/">Ochrana osobných údajov</a></li>
+        <li><a href="/podmienky-pouzivania/">Podmienky používania</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 VýpočetPercent. Obsah naposledy skontrolovaný 29. decembra 2026.</p>
+  </div>
+</footer>
+<script src="/assets/app.js?v=a6be3817" defer></script>
+</body>
+</html>

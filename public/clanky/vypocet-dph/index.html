@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Výpočet DPH 2026: cena s DPH a bez DPH | Výpočet percent</title>
+<meta name="description" content="Ako pripočítať DPH k cene a ako vypočítať základ a daň zo sumy s DPH. Aktuálne sadzby DPH na Slovensku, vzorce, tabuľka koeficientov a príklady.">
+<link rel="canonical" href="https://vypocetpercentsk.com/clanky/vypocet-dph/">
+<meta name="theme-color" content="#1e40af" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
+<meta property="og:site_name" content="Výpočet percent">
+<meta property="og:locale" content="sk_SK">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Výpočet DPH 2026: cena s DPH a bez DPH">
+<meta property="og:description" content="Ako pripočítať DPH k cene a ako vypočítať základ a daň zo sumy s DPH. Aktuálne sadzby DPH na Slovensku, vzorce, tabuľka koeficientov a príklady.">
+<meta property="og:url" content="https://vypocetpercentsk.com/clanky/vypocet-dph/">
+<meta property="og:image" content="https://vypocetpercentsk.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="/assets/style.css?v=a6be3817">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Výpočet DPH na Slovensku: cena s DPH a bez DPH (23 %, 19 %, 5 %)","description":"Ako pripočítať DPH k cene a ako vypočítať základ a daň zo sumy s DPH. Aktuálne sadzby DPH na Slovensku, vzorce, tabuľka koeficientov a príklady.","inLanguage":"sk-SK","datePublished":"2026-12-29","dateModified":"2026-12-29","image":"https://vypocetpercentsk.com/assets/og-image.png","author":{"@type":"Organization","name":"Redakcia Výpočet percent","url":"https://vypocetpercentsk.com/o-nas/"},"publisher":{"@type":"Organization","name":"Výpočet percent","url":"https://vypocetpercentsk.com","logo":{"@type":"ImageObject","url":"https://vypocetpercentsk.com/assets/apple-touch-icon.png"}},"mainEntityOfPage":"https://vypocetpercentsk.com/clanky/vypocet-dph/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Domov","item":"https://vypocetpercentsk.com/"},{"@type":"ListItem","position":2,"name":"Články","item":"https://vypocetpercentsk.com/clanky/"},{"@type":"ListItem","position":3,"name":"Výpočet DPH na Slovensku: cena s DPH a bez DPH (23 %, 19 %, 5 %)","item":"https://vypocetpercentsk.com/clanky/vypocet-dph/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Koľko je DPH zo 100 € s DPH pri sadzbe 23 %?","acceptedAnswer":{"@type":"Answer","text":"DPH = 100 × 23 / 123 ≈ 18,70 €. Základ bez DPH je 81,30 €."}},{"@type":"Question","name":"Prečo nemôžem od ceny s DPH jednoducho odpočítať 23 %?","acceptedAnswer":{"@type":"Answer","text":"Pretože 23 % sa počíta zo základu bez DPH, nie z ceny s DPH. 123 € mínus 23 % je 94,71 €, ale správny základ je 100 €."}},{"@type":"Question","name":"Aká je základná sadzba DPH na Slovensku?","acceptedAnswer":{"@type":"Answer","text":"Od 1. januára 2025 je základná sadzba DPH 23 %. Znížené sadzby sú 19 % a 5 %."}}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#obsah">Preskočiť na obsah</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/" aria-label="Výpočet percent, úvodná stránka"><svg class="logo-mark" viewBox="0 0 40 40" width="36" height="36" aria-hidden="true" focusable="false">
+  <rect width="40" height="40" rx="10" fill="currentColor"/>
+  <circle cx="13" cy="13" r="4.5" fill="none" stroke="#fff" stroke-width="3"/>
+  <circle cx="27" cy="27" r="4.5" fill="none" stroke="#fff" stroke-width="3"/>
+  <path d="M28 9 12 31" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/>
+</svg><span>Výpočet<b>percent</b></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="menu-icon" aria-hidden="true"></span><span class="visually-hidden">Menu</span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Hlavná navigácia"><ul><li><a href="/">Kalkulačky</a></li><li><a href="/clanky/" aria-current="page">Články</a></li><li><a href="/kalkulacka-dph/">Kalkulačka DPH</a></li><li><a href="/o-nas/">O nás</a></li></ul></nav>
+  </div>
+</header>
+<main id="obsah">
+<div class="container">
+<nav class="breadcrumbs" aria-label="Omrvinková navigácia"><ol><li><a href="/">Domov</a></li><li><a href="/clanky/">Články</a></li><li aria-current="page">Výpočet DPH na Slovensku: cena s DPH a bez DPH (23 %, 19 %, 5 %)</li></ol></nav>
+<div class="article-layout">
+<article class="prose">
+  <header class="article-header">
+    <span class="badge">Dane</span>
+    <h1>Výpočet DPH na Slovensku: cena s DPH a bez DPH (23 %, 19 %, 5 %)</h1>
+    <p class="article-meta">
+      <span>Autor: <a href="/o-nas/">Redakcia Výpočet percent</a></span>
+      <span>Publikované <time datetime="2026-12-29">29. decembra 2026</time></span>
+      
+      <span>3 min čítania</span>
+    </p>
+    <p class="lead">Daň z pridanej hodnoty je percento, ktoré sa pripočítava k cene tovaru alebo služby. Ukážeme, ako ju pripočítať, ako ju zo sumy „vytiahnuť“ a prečo nestačí jednoducho odpočítať 23 %.</p>
+  </header>
+  <details class="toc" open>
+    <summary>Obsah článku</summary>
+    <ol><li><a href="#aktualne-sadzby-dph-na-slovensku">Aktuálne sadzby DPH na Slovensku</a></li><li><a href="#ako-pripocitat-dph-z-ceny-bez-dph-na-cenu-s-dph">Ako pripočítať DPH (z ceny bez DPH na cenu s DPH)</a></li><li><a href="#ako-vypocitat-dph-zo-sumy-s-dph">Ako vypočítať DPH zo sumy s DPH</a></li><li><a href="#tabulka-koeficientov">Tabuľka koeficientov</a></li><li><a href="#zaokruhlovanie">Zaokrúhľovanie</a></li><li><a href="#kedy-sa-dph-tyka-bezneho-cloveka">Kedy sa DPH týka bežného človeka</a></li><li><a href="#caste-otazky">Časté otázky</a></li><li><a href="#zdroje">Zdroje</a></li></ol>
+  </details>
+  
+<h2 id="aktualne-sadzby-dph-na-slovensku">Aktuálne sadzby DPH na Slovensku</h2>
+<p>Od 1. januára 2025 platia na Slovensku tri sadzby DPH. Ústredný portál verejnej správy slovensko.sk ich uvádza takto:</p>
+<div class="table-wrap">
+<table>
+  <caption>Sadzby DPH (stav k 29. decembru 2026)</caption>
+  <thead><tr><th>Sadzba</th><th>Výška</th><th>Na čo sa vzťahuje (zjednodušene)</th></tr></thead>
+  <tbody>
+    <tr><td>Základná</td><td>23 %</td><td>väčšina tovarov a služieb</td></tr>
+    <tr><td>Prvá znížená</td><td>19 %</td><td>vybrané potraviny a nealkoholické nápoje, elektrina, reštauračné služby pri podávaní nápojov</td></tr>
+    <tr><td>Druhá znížená</td><td>5 %</td><td>vybrané základné potraviny, lieky a zdravotnícke pomôcky, knihy a tlač, ubytovanie, reštauračné služby pri podávaní jedla a ďalšie</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Do konca roka 2024 bola základná sadzba 20 % a znížené sadzby 10 % a 5 %. Od 1. januára 2026 sa niektoré výrobky so zvýšeným obsahom cukru a soli (napríklad cukrovinky, zmrzlina či sladené nápoje) presunuli z 19 % do základnej sadzby 23 %. Podľa dostupných informácií sa od 1. januára 2027 výška sadzieb nemení.</p>
+<div class="note">
+  <p>Presné zaradenie tovaru do sadzby určuje zákon č. 222/2004 Z. z. o dani z pridanej hodnoty a jeho prílohy č. 7 a 7a. Pri pochybnostiach sa obráťte na Finančnú správu alebo daňového poradcu.</p>
+</div>
+
+<h2 id="ako-pripocitat-dph-z-ceny-bez-dph-na-cenu-s-dph">Ako pripočítať DPH (z ceny bez DPH na cenu s DPH)</h2>
+<p>DPH sa počíta zo základu dane, teda z ceny bez DPH:</p>
+<div class="formula">
+  <p><span class="f">DPH = základ × sadzba / 100</span></p>
+  <p><span class="f">cena s DPH = základ × (1 + sadzba / 100)</span></p>
+</div>
+<div class="example">
+  <strong>Príklad: sadzba 23 %</strong>
+  <p>Služba stojí 250 € bez DPH. DPH = 250 × 0,23 = 57,50 €. Cena s DPH = 250 × 1,23 = <strong>307,50 €</strong>.</p>
+</div>
+<section class="calc" data-calc="dph">
+  <h3 class="calc-title">Kalkulačka DPH</h3>
+  <p class="calc-intro">Sadzby DPH na Slovensku: 23 %, 19 % a 5 %.</p>
+  <form class="calc-form" novalidate onsubmit="return false">
+    <div class="fields"><div class="field">
+    <label for="f28-amount">Suma</label>
+    <div class="input-wrap has-suffix">
+      <input id="f28-amount" name="amount" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="100">
+      <span class="suffix" aria-hidden="true">€</span>
+    </div>
+  </div><div class="field">
+    <label for="f29-rate">Sadzba DPH</label>
+    <div class="input-wrap select-wrap">
+      <select id="f29-rate" name="rate"><option value="23" selected>23 % (základná)</option><option value="19">19 % (znížená)</option><option value="5">5 % (znížená)</option></select>
+    </div>
+  </div><div class="field">
+    <label for="f30-dir">Zadaná suma je</label>
+    <div class="input-wrap select-wrap">
+      <select id="f30-dir" name="dir"><option value="net" selected>bez DPH (pripočítať DPH)</option><option value="gross">s DPH (vypočítať základ)</option></select>
+    </div>
+  </div></div>
+    <output class="calc-result" aria-live="polite"><span class="placeholder">Zadajte čísla a výsledok sa zobrazí hneď.</span></output>
+  </form>
+</section>
+
+<h2 id="ako-vypocitat-dph-zo-sumy-s-dph">Ako vypočítať DPH zo sumy s DPH</h2>
+<p>Toto je najčastejšia chyba: ak má tovar cenu 123 € s DPH 23 %, DPH nie je 23 % zo 123 € (28,29 €). DPH sa totiž počítala zo základu, ktorý nepoznáme. Správny postup je deliť, nie odčítať percentá:</p>
+<div class="formula">
+  <p><span class="f">základ = cena s DPH / (1 + sadzba / 100)</span></p>
+  <p><span class="f">DPH = cena s DPH × sadzba / (100 + sadzba)</span></p>
+</div>
+<div class="example">
+  <strong>Príklad: 123 € s DPH 23 %</strong>
+  <p>Základ = 123 / 1,23 = 100 €. DPH = 123 × 23 / 123 = <strong>23 €</strong>.</p>
+</div>
+<div class="example">
+  <strong>Príklad: nákup potravín za 47,60 € s DPH 19 %</strong>
+  <p>Základ = 47,60 / 1,19 = 40,00 €. DPH = 7,60 €.</p>
+</div>
+
+<h2 id="tabulka-koeficientov">Tabuľka koeficientov</h2>
+<div class="table-wrap">
+<table>
+  <caption>Koeficienty na rýchly výpočet (zaokrúhlené na 4 desatinné miesta)</caption>
+  <thead><tr><th>Sadzba</th><th>Bez DPH → s DPH (násobiť)</th><th>S DPH → bez DPH (deliť)</th><th>Podiel DPH v cene s DPH</th></tr></thead>
+  <tbody>
+    <tr><td>23 %</td><td>× 1,23</td><td>÷ 1,23</td><td>18,6992 %</td></tr>
+    <tr><td>19 %</td><td>× 1,19</td><td>÷ 1,19</td><td>15,9664 %</td></tr>
+    <tr><td>5 %</td><td>× 1,05</td><td>÷ 1,05</td><td>4,7619 %</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Posledný stĺpec hovorí, akú časť zaplatenej ceny tvorí daň. Pri sadzbe 23 % je to 23 / 123, teda približne 18,7 %. Pri sadzbe 5 % iba 5 / 105, teda približne 4,76 %.</p>
+
+<h2 id="zaokruhlovanie">Zaokrúhľovanie</h2>
+<p>Daň sa na faktúrach uvádza v eurách s presnosťou na dve desatinné miesta. Pri viacerých položkách môže súčet DPH vypočítaný po položkách vyjsť o cent inak ako DPH vypočítaná zo súčtu. Ako postupovať pri zaokrúhľovaní na doklade, upravuje zákon o DPH a súvisiace usmernenia Finančnej správy. Naša kalkulačka zaokrúhľuje až konečný výsledok.</p>
+
+<h2 id="kedy-sa-dph-tyka-bezneho-cloveka">Kedy sa DPH týka bežného človeka</h2>
+<ul>
+  <li><strong>Pri nákupoch</strong> je DPH už zahrnutá v cene. Ceny pre spotrebiteľov sa uvádzajú s DPH.</li>
+  <li><strong>Pri faktúrach</strong> od živnostníkov a firiem, ktorí sú platiteľmi DPH, vidíte základ, sadzbu a sumu dane zvlášť.</li>
+  <li><strong>Ak nie ste platiteľ DPH</strong>, nepripočítavate ju na svoje faktúry. Kedy vzniká povinnosť registrácie, určuje zákon o DPH.</li>
+</ul>
+
+  <h2 id="caste-otazky">Časté otázky</h2>
+<div class="faq"><details><summary>Koľko je DPH zo 100 € s DPH pri sadzbe 23 %?</summary><p>DPH = 100 × 23 / 123 ≈ 18,70 €. Základ bez DPH je 81,30 €.</p></details><details><summary>Prečo nemôžem od ceny s DPH jednoducho odpočítať 23 %?</summary><p>Pretože 23 % sa počíta zo základu bez DPH, nie z ceny s DPH. 123 € mínus 23 % je 94,71 €, ale správny základ je 100 €.</p></details><details><summary>Aká je základná sadzba DPH na Slovensku?</summary><p>Od 1. januára 2025 je základná sadzba DPH 23 %. Znížené sadzby sú 19 % a 5 %.</p></details></div>
+  <h2 id="zdroje">Zdroje</h2>
+<ul class="sources"><li><a href="https://www.slovensko.sk/sk/agendy/agenda/_dan-z-pridanej-hodnoty1" rel="noopener" target="_blank">slovensko.sk: Daň z pridanej hodnoty (sadzby DPH)</a></li><li><a href="https://static.slov-lex.sk/pdf/SK/ZZ/2004/222/ZZ_2004_222_20260101.pdf" rel="noopener" target="_blank">Slov-Lex: Zákon č. 222/2004 Z. z. o dani z pridanej hodnoty (znenie od 1. 1. 2026)</a></li><li><a href="https://www.podnikajte.sk/dan-z-pridanej-hodnoty/sadzby-dph-v-roku-2027" rel="noopener" target="_blank">Podnikajte.sk: Sadzby DPH v roku 2027 (16. 12. 2026)</a></li><li><a href="https://www.podnikajte.sk/dan-z-pridanej-hodnoty/sadzby-dph-od-1-1-2026" rel="noopener" target="_blank">Podnikajte.sk: Sadzby DPH od 1. 1. 2026</a></li><li><a href="https://www.podnikajte.sk/dan-z-pridanej-hodnoty/sadzby-dph-2025" rel="noopener" target="_blank">Podnikajte.sk: Sadzby DPH v roku 2025 na Slovensku</a></li></ul>
+<p class="muted">Údaje sme skontrolovali 29. decembra 2026. Ak nájdete chybu, napíšte nám cez stránku <a href="/kontakt/">Kontakt</a>.</p>
+  <div class="author-box">
+    <div class="card-icon" aria-hidden="true">%</div>
+    <p><strong>Redakcia Výpočet percent</strong><br>Píšeme návody na počítanie percent v slovenčine. Každý príklad prepočítavame a údaje, ktoré sa menia, overujeme v oficiálnych zdrojoch. Viac v <a href="/redakcne-zasady/">redakčných zásadách</a>.</p>
+  </div>
+  <h2 id="suvisiace-clanky">Súvisiace články</h2><ul class="card-grid"><li><article class="card">
+    <span class="badge">Nakupovanie</span>
+    <h3><a href="/clanky/vypocet-zlavy/">Výpočet zľavy: cena po zľave a koľko ušetríte</a></h3>
+    <p>Ako vypočítať cenu po zľave, hodnotu zľavy v eurách, dvojitú zľavu a akcie typu 2 + 1 zadarmo. Príklady a rýchle triky na nákupy.</p>
+    <p class="meta">3 min čítania · aktualizované 29. decembra 2026</p>
+  </article></li><li><article class="card">
+    <span class="badge">Zmeny v %</span>
+    <h3><a href="/clanky/spatny-vypocet-percent/">Spätný výpočet percent: aká bola pôvodná cena</a></h3>
+    <p>Ako zistiť pôvodnú hodnotu pred zľavou, zdražením alebo pripočítaním percent. Vzorec, riešené príklady a najčastejšia chyba pri spätnom výpočte.</p>
+    <p class="meta">2 min čítania · aktualizované 29. decembra 2026</p>
+  </article></li><li><article class="card">
+    <span class="badge">Základy</span>
+    <h3><a href="/clanky/ako-vypocitat-percenta/">Ako vypočítať percentá: vzorec, postup a príklady</a></h3>
+    <p>Naučte sa počítať percentá krok za krokom. Základný vzorec, tri typy úloh, počítanie spamäti a riešené príklady zo života.</p>
+    <p class="meta">3 min čítania · aktualizované 29. decembra 2026</p>
+  </article></li></ul>
+</article>
+<aside class="article-aside" aria-label="Doplnkový obsah">
+  <div class="aside-box">
+    <h2>Rýchle kalkulačky</h2>
+    <ul>
+      <li><a href="/#kalkulacky">Percentá z čísla</a></li>
+      <li><a href="/#kalkulacky">Percentuálna zmena</a></li>
+      <li><a href="/#kalkulacky">Kalkulačka zľavy</a></li>
+      <li><a href="/kalkulacka-dph/">Kalkulačka DPH</a></li>
+    </ul>
+  </div>
+  <div class="aside-box">
+    <h2>Ďalšie články</h2>
+    <ul><li><a href="/clanky/kolko-percent-je-cislo-z-cisla/">Koľko percent je číslo z čísla: postup a príklady</a></li><li><a href="/clanky/percentualny-narast-a-pokles/">Percentuálna zmena: ako vypočítať nárast a pokles v %</a></li><li><a href="/clanky/percenta-vs-percentualne-body/">Percentá a percentuálne body: aký je rozdiel</a></li><li><a href="/clanky/jednoduche-a-zlozene-urocenie/">Jednoduché a zložené úročenie: výpočet úrokov v percentách</a></li><li><a href="/clanky/percenta-v-exceli/">Ako počítať percentá v Exceli a Google Tabuľkách</a></li></ul>
+  </div>
+</aside>
+</div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand brand-footer" href="/"><svg class="logo-mark" viewBox="0 0 40 40" width="36" height="36" aria-hidden="true" focusable="false">
+  <rect width="40" height="40" rx="10" fill="currentColor"/>
+  <circle cx="13" cy="13" r="4.5" fill="none" stroke="#fff" stroke-width="3"/>
+  <circle cx="27" cy="27" r="4.5" fill="none" stroke="#fff" stroke-width="3"/>
+  <path d="M28 9 12 31" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/>
+</svg><span>Výpočet<b>percent</b></span></a>
+      <p class="muted">Kalkulačky a návody na počítanie percent v slovenčine. Výsledky slúžia na orientáciu; pri daniach a zmluvách sa riaďte platnými predpismi a dokladmi.</p>
+    </div>
+    <div>
+      <h2 class="footer-title">Obsah</h2>
+      <ul>
+        <li><a href="/">Percentuálne kalkulačky</a></li>
+        <li><a href="/clanky/">Všetky články</a></li>
+        <li><a href="/kalkulacka-dph/">Kalkulačka DPH</a></li>
+        <li><a href="/mapa-stranky/">Mapa stránky</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer-title">O stránke</h2>
+      <ul>
+        <li><a href="/o-nas/">O nás</a></li>
+        <li><a href="/redakcne-zasady/">Redakčné zásady</a></li>
+        <li><a href="/kontakt/">Kontakt</a></li>
+        <li><a href="/ochrana-osobnych-udajov/">Ochrana osobných údajov</a></li>
+        <li><a href="/podmienky-pouzivania/">Podmienky používania</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 VýpočetPercent. Obsah naposledy skontrolovaný 29. decembra 2026.</p>
+  </div>
+</footer>
+<script src="/assets/app.js?v=a6be3817" defer></script>
+</body>
+</html>

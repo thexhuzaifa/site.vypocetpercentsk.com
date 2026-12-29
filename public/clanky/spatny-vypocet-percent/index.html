@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Spätný výpočet percent: aká bola pôvodná cena | Výpočet percent</title>
+<meta name="description" content="Ako zistiť pôvodnú hodnotu pred zľavou, zdražením alebo pripočítaním percent. Vzorec, riešené príklady a najčastejšia chyba pri spätnom výpočte.">
+<link rel="canonical" href="https://vypocetpercentsk.com/clanky/spatny-vypocet-percent/">
+<meta name="theme-color" content="#1e40af" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
+<meta property="og:site_name" content="Výpočet percent">
+<meta property="og:locale" content="sk_SK">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Spätný výpočet percent: aká bola pôvodná cena">
+<meta property="og:description" content="Ako zistiť pôvodnú hodnotu pred zľavou, zdražením alebo pripočítaním percent. Vzorec, riešené príklady a najčastejšia chyba pri spätnom výpočte.">
+<meta property="og:url" content="https://vypocetpercentsk.com/clanky/spatny-vypocet-percent/">
+<meta property="og:image" content="https://vypocetpercentsk.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="/assets/style.css?v=a6be3817">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Spätný výpočet percent: aká bola pôvodná cena","description":"Ako zistiť pôvodnú hodnotu pred zľavou, zdražením alebo pripočítaním percent. Vzorec, riešené príklady a najčastejšia chyba pri spätnom výpočte.","inLanguage":"sk-SK","datePublished":"2026-12-29","dateModified":"2026-12-29","image":"https://vypocetpercentsk.com/assets/og-image.png","author":{"@type":"Organization","name":"Redakcia Výpočet percent","url":"https://vypocetpercentsk.com/o-nas/"},"publisher":{"@type":"Organization","name":"Výpočet percent","url":"https://vypocetpercentsk.com","logo":{"@type":"ImageObject","url":"https://vypocetpercentsk.com/assets/apple-touch-icon.png"}},"mainEntityOfPage":"https://vypocetpercentsk.com/clanky/spatny-vypocet-percent/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Domov","item":"https://vypocetpercentsk.com/"},{"@type":"ListItem","position":2,"name":"Články","item":"https://vypocetpercentsk.com/clanky/"},{"@type":"ListItem","position":3,"name":"Spätný výpočet percent: aká bola pôvodná cena","item":"https://vypocetpercentsk.com/clanky/spatny-vypocet-percent/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Ako zistím pôvodnú cenu, ak poznám cenu po zľave 50 %?","acceptedAnswer":{"@type":"Answer","text":"Cenu po zľave vynásobte dvomi (alebo vydeľte číslom 0,5). Po zľave 50 % ste zaplatili polovicu pôvodnej ceny."}},{"@type":"Question","name":"Dá sa zistiť pôvodná cena pri zľave 100 %?","acceptedAnswer":{"@type":"Answer","text":"Nie. Po zľave 100 % je cena nula a z nuly sa pôvodná hodnota zistiť nedá."}},{"@type":"Question","name":"Prečo sa zľava 20 % nevyrovná pripočítaním 20 %?","acceptedAnswer":{"@type":"Answer","text":"Lebo základ je iný. 100 € po zľave 20 % je 80 €, no 20 % z 80 € je iba 16 €. Na návrat na 100 € treba k 80 € pripočítať 25 %."}}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#obsah">Preskočiť na obsah</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/" aria-label="Výpočet percent, úvodná stránka"><svg class="logo-mark" viewBox="0 0 40 40" width="36" height="36" aria-hidden="true" focusable="false">
+  <rect width="40" height="40" rx="10" fill="currentColor"/>
+  <circle cx="13" cy="13" r="4.5" fill="none" stroke="#fff" stroke-width="3"/>
+  <circle cx="27" cy="27" r="4.5" fill="none" stroke="#fff" stroke-width="3"/>
+  <path d="M28 9 12 31" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/>
+</svg><span>Výpočet<b>percent</b></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="menu-icon" aria-hidden="true"></span><span class="visually-hidden">Menu</span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Hlavná navigácia"><ul><li><a href="/">Kalkulačky</a></li><li><a href="/clanky/" aria-current="page">Články</a></li><li><a href="/kalkulacka-dph/">Kalkulačka DPH</a></li><li><a href="/o-nas/">O nás</a></li></ul></nav>
+  </div>
+</header>
+<main id="obsah">
+<div class="container">
+<nav class="breadcrumbs" aria-label="Omrvinková navigácia"><ol><li><a href="/">Domov</a></li><li><a href="/clanky/">Články</a></li><li aria-current="page">Spätný výpočet percent: aká bola pôvodná cena</li></ol></nav>
+<div class="article-layout">
+<article class="prose">
+  <header class="article-header">
+    <span class="badge">Zmeny v %</span>
+    <h1>Spätný výpočet percent: aká bola pôvodná cena</h1>
+    <p class="article-meta">
+      <span>Autor: <a href="/o-nas/">Redakcia Výpočet percent</a></span>
+      <span>Publikované <time datetime="2026-12-29">29. decembra 2026</time></span>
+      
+      <span>2 min čítania</span>
+    </p>
+    <p class="lead">Viete, koľko ste zaplatili po zľave, a chcete zistiť pôvodnú cenu? Alebo poznáte mzdu po zvýšení a hľadáte tú pôvodnú? Na spätný výpočet nestačí pripočítať alebo odpočítať rovnaké percento.</p>
+  </header>
+  <details class="toc" open>
+    <summary>Obsah článku</summary>
+    <ol><li><a href="#preco-nestaci-pripocitat-percenta-spat">Prečo nestačí pripočítať percentá späť</a></li><li><a href="#vzorec">Vzorec</a></li><li><a href="#riesene-priklady">Riešené príklady</a></li><li><a href="#spatny-vypocet-pri-viacerych-zmenach">Spätný výpočet pri viacerých zmenách</a></li><li><a href="#ako-si-vysledok-overit">Ako si výsledok overiť</a></li><li><a href="#kde-sa-spatny-vypocet-hodi">Kde sa spätný výpočet hodí</a></li><li><a href="#caste-otazky">Časté otázky</a></li><li><a href="#zdroje">Zdroje</a></li></ol>
+  </details>
+  
+<h2 id="preco-nestaci-pripocitat-percenta-spat">Prečo nestačí pripočítať percentá späť</h2>
+<p>Tovar po zľave 20 % stojí 80 €. Mnohí by pripočítali 20 % a dostali 96 €. To je však chyba: zľava 20 % sa počítala z pôvodnej ceny, nie z 80 €. Ak by pôvodná cena bola 96 €, po zľave 20 % by stál 76,80 €, nie 80 €.</p>
+<p>Správna úvaha: po zľave 20 % zostalo 80 % pôvodnej ceny. Ak 80 % je 80 €, potom 1 % je 1 € a 100 % je <strong>100 €</strong>.</p>
+
+<h2 id="vzorec">Vzorec</h2>
+<div class="formula">
+  <p><span class="f">pôvodná hodnota po znížení o p % = konečná / (1 − p/100)</span></p>
+  <p><span class="f">pôvodná hodnota po zvýšení o p % = konečná / (1 + p/100)</span></p>
+</div>
+<p>Teda neodčítavate ani nepripočítavate, ale <strong>delíte</strong> tým istým koeficientom, ktorým sa pôvodne násobilo.</p>
+<section class="calc" data-calc="reverse">
+  <h3 class="calc-title">Spätný výpočet pôvodnej hodnoty</h3>
+  <p class="calc-intro">Zistite cenu pred zľavou alebo pred zdražením.</p>
+  <form class="calc-form" novalidate onsubmit="return false">
+    <div class="fields"><div class="field">
+    <label for="f31-final">Konečná hodnota</label>
+    <div class="input-wrap">
+      <input id="f31-final" name="final" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="67,20">
+      
+    </div>
+  </div><div class="field">
+    <label for="f32-p">Percento</label>
+    <div class="input-wrap has-suffix">
+      <input id="f32-p" name="p" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="20">
+      <span class="suffix" aria-hidden="true">%</span>
+    </div>
+  </div><div class="field">
+    <label for="f33-op">Konečná hodnota je po</label>
+    <div class="input-wrap select-wrap">
+      <select id="f33-op" name="op"><option value="down" selected>znížení (zľave)</option><option value="up">zvýšení (zdražení)</option></select>
+    </div>
+  </div></div>
+    <output class="calc-result" aria-live="polite"><span class="placeholder">Zadajte čísla a výsledok sa zobrazí hneď.</span></output>
+  </form>
+</section>
+
+<h2 id="riesene-priklady">Riešené príklady</h2>
+<div class="example">
+  <strong>Cena pred zľavou</strong>
+  <p>Topánky po zľave 35 % stoja 52 €. Aká bola pôvodná cena?</p>
+  <p>Zaplatili ste 65 % ceny: 52 / 0,65 = <strong>80 €</strong>.</p>
+</div>
+<div class="example">
+  <strong>Mzda pred zvýšením</strong>
+  <p>Po zvýšení o 6 % je hrubá mzda 1 802 €. Aká bola predtým?</p>
+  <p>1 802 / 1,06 = <strong>1 700 €</strong>.</p>
+</div>
+<div class="example">
+  <strong>Cena bez DPH</strong>
+  <p>Cena s DPH 23 % je 61,50 €. Aká je cena bez DPH?</p>
+  <p>61,50 / 1,23 = <strong>50 €</strong>. Podrobnosti nájdete v článku <a href="/clanky/vypocet-dph/">Výpočet DPH na Slovensku</a>.</p>
+</div>
+<div class="example">
+  <strong>Hodnota pred poklesom</strong>
+  <p>Počet návštevníkov klesol o 12 % na 2 640. Koľko ich bolo pôvodne?</p>
+  <p>2 640 / 0,88 = <strong>3 000</strong>.</p>
+</div>
+
+<h2 id="spatny-vypocet-pri-viacerych-zmenach">Spätný výpočet pri viacerých zmenách</h2>
+<p>Ak sa hodnota menila viackrát, vydeľte konečnú hodnotu všetkými koeficientmi postupne (alebo ich súčinom).</p>
+<div class="example">
+  <strong>Príklad</strong>
+  <p>Tovar najprv zdražel o 10 %, potom bol zľavnený o 25 % a teraz stojí 49,50 €. Aká bola pôvodná cena?</p>
+  <p>Súčin koeficientov: 1,10 × 0,75 = 0,825. Pôvodná cena = 49,50 / 0,825 = <strong>60 €</strong>.</p>
+</div>
+
+<h2 id="ako-si-vysledok-overit">Ako si výsledok overiť</h2>
+<p>Pôvodnú hodnotu, ktorú ste vypočítali, dosaďte do „dopredného“ výpočtu. Ak 80 € zľavníte o 35 %, dostanete 80 × 0,65 = 52 €. Výsledok sedí, takže výpočet je správny. Takúto kontrolu odporúčame vždy, keď z výsledku niečo vyplýva, napríklad pri reklamácii alebo porovnávaní ponúk.</p>
+
+<h2 id="kde-sa-spatny-vypocet-hodi">Kde sa spätný výpočet hodí</h2>
+<ul>
+  <li>Overenie, či bola zľava v obchode naozaj taká, ako sa uvádza.</li>
+  <li>Výpočet ceny bez DPH z bločku alebo faktúry.</li>
+  <li>Zistenie pôvodnej mzdy, nájmu alebo ceny energií pred valorizáciou.</li>
+  <li>Štatistika: aká bola hodnota pred zverejneným medziročným rastom.</li>
+</ul>
+
+  <h2 id="caste-otazky">Časté otázky</h2>
+<div class="faq"><details><summary>Ako zistím pôvodnú cenu, ak poznám cenu po zľave 50 %?</summary><p>Cenu po zľave vynásobte dvomi (alebo vydeľte číslom 0,5). Po zľave 50 % ste zaplatili polovicu pôvodnej ceny.</p></details><details><summary>Dá sa zistiť pôvodná cena pri zľave 100 %?</summary><p>Nie. Po zľave 100 % je cena nula a z nuly sa pôvodná hodnota zistiť nedá.</p></details><details><summary>Prečo sa zľava 20 % nevyrovná pripočítaním 20 %?</summary><p>Lebo základ je iný. 100 € po zľave 20 % je 80 €, no 20 % z 80 € je iba 16 €. Na návrat na 100 € treba k 80 € pripočítať 25 %.</p></details></div>
+  <h2 id="zdroje">Zdroje</h2>
+<ul class="sources"><li><a href="https://support.microsoft.com/en-us/excel/calculate-percentages" rel="noopener" target="_blank">Microsoft Support: Calculate percentages (zvýšenie a zníženie o percento)</a></li><li><a href="https://ec.europa.eu/eurostat/statistics-explained/index.php/Glossary:Percentage_change" rel="noopener" target="_blank">Eurostat: Glossary – Percentage change</a></li></ul>
+<p class="muted">Údaje sme skontrolovali 29. decembra 2026. Ak nájdete chybu, napíšte nám cez stránku <a href="/kontakt/">Kontakt</a>.</p>
+  <div class="author-box">
+    <div class="card-icon" aria-hidden="true">%</div>
+    <p><strong>Redakcia Výpočet percent</strong><br>Píšeme návody na počítanie percent v slovenčine. Každý príklad prepočítavame a údaje, ktoré sa menia, overujeme v oficiálnych zdrojoch. Viac v <a href="/redakcne-zasady/">redakčných zásadách</a>.</p>
+  </div>
+  <h2 id="suvisiace-clanky">Súvisiace články</h2><ul class="card-grid"><li><article class="card">
+    <span class="badge">Nakupovanie</span>
+    <h3><a href="/clanky/vypocet-zlavy/">Výpočet zľavy: cena po zľave a koľko ušetríte</a></h3>
+    <p>Ako vypočítať cenu po zľave, hodnotu zľavy v eurách, dvojitú zľavu a akcie typu 2 + 1 zadarmo. Príklady a rýchle triky na nákupy.</p>
+    <p class="meta">3 min čítania · aktualizované 29. decembra 2026</p>
+  </article></li><li><article class="card">
+    <span class="badge">Zmeny v %</span>
+    <h3><a href="/clanky/percentualny-narast-a-pokles/">Percentuálna zmena: ako vypočítať nárast a pokles v %</a></h3>
+    <p>Vzorec na percentuálny nárast a pokles, riešené príklady s cenami a mzdami, rozdiel medzi zmenou o % a na % a najčastejšie omyly.</p>
+    <p class="meta">2 min čítania · aktualizované 29. decembra 2026</p>
+  </article></li><li><article class="card">
+    <span class="badge">Dane</span>
+    <h3><a href="/clanky/vypocet-dph/">Výpočet DPH na Slovensku: cena s DPH a bez DPH (23 %, 19 %, 5 %)</a></h3>
+    <p>Ako pripočítať DPH k cene a ako vypočítať základ a daň zo sumy s DPH. Aktuálne sadzby DPH na Slovensku, vzorce, tabuľka koeficientov a príklady.</p>
+    <p class="meta">3 min čítania · aktualizované 29. decembra 2026</p>
+  </article></li></ul>
+</article>
+<aside class="article-aside" aria-label="Doplnkový obsah">
+  <div class="aside-box">
+    <h2>Rýchle kalkulačky</h2>
+    <ul>
+      <li><a href="/#kalkulacky">Percentá z čísla</a></li>
+      <li><a href="/#kalkulacky">Percentuálna zmena</a></li>
+      <li><a href="/#kalkulacky">Kalkulačka zľavy</a></li>
+      <li><a href="/kalkulacka-dph/">Kalkulačka DPH</a></li>
+    </ul>
+  </div>
+  <div class="aside-box">
+    <h2>Ďalšie články</h2>
+    <ul><li><a href="/clanky/ako-vypocitat-percenta/">Ako vypočítať percentá: vzorec, postup a príklady</a></li><li><a href="/clanky/kolko-percent-je-cislo-z-cisla/">Koľko percent je číslo z čísla: postup a príklady</a></li><li><a href="/clanky/percenta-vs-percentualne-body/">Percentá a percentuálne body: aký je rozdiel</a></li><li><a href="/clanky/jednoduche-a-zlozene-urocenie/">Jednoduché a zložené úročenie: výpočet úrokov v percentách</a></li><li><a href="/clanky/percenta-v-exceli/">Ako počítať percentá v Exceli a Google Tabuľkách</a></li></ul>
+  </div>
+</aside>
+</div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand brand-footer" href="/"><svg class="logo-mark" viewBox="0 0 40 40" width="36" height="36" aria-hidden="true" focusable="false">
+  <rect width="40" height="40" rx="10" fill="currentColor"/>
+  <circle cx="13" cy="13" r="4.5" fill="none" stroke="#fff" stroke-width="3"/>
+  <circle cx="27" cy="27" r="4.5" fill="none" stroke="#fff" stroke-width="3"/>
+  <path d="M28 9 12 31" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/>
+</svg><span>Výpočet<b>percent</b></span></a>
+      <p class="muted">Kalkulačky a návody na počítanie percent v slovenčine. Výsledky slúžia na orientáciu; pri daniach a zmluvách sa riaďte platnými predpismi a dokladmi.</p>
+    </div>
+    <div>
+      <h2 class="footer-title">Obsah</h2>
+      <ul>
+        <li><a href="/">Percentuálne kalkulačky</a></li>
+        <li><a href="/clanky/">Všetky články</a></li>
+        <li><a href="/kalkulacka-dph/">Kalkulačka DPH</a></li>
+        <li><a href="/mapa-stranky/">Mapa stránky</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer-title">O stránke</h2>
+      <ul>
+        <li><a href="/o-nas/">O nás</a></li>
+        <li><a href="/redakcne-zasady/">Redakčné zásady</a></li>
+        <li><a href="/kontakt/">Kontakt</a></li>
+        <li><a href="/ochrana-osobnych-udajov/">Ochrana osobných údajov</a></li>
+        <li><a href="/podmienky-pouzivania/">Podmienky používania</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 VýpočetPercent. Obsah naposledy skontrolovaný 29. decembra 2026.</p>
+  </div>
+</footer>
+<script src="/assets/app.js?v=a6be3817" defer></script>
+</body>
+</html>
