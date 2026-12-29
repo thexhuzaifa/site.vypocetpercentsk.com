@@ -1,4 +1,4 @@
-# vypocetpercentsk.com
+# site.vypocetpercentsk.com
 
 Slovak article website about percentage calculations ("výpočet percent"): 12 articles with sources, interactive calculators (percent of a number, percentage share, percentage change, add/subtract %, discount, Slovak VAT/DPH 23 % / 19 % / 5 %, interest, CAGR, % ↔ ‰ conversion) and standard pages (About, Contact, Privacy & cookies, Terms, Editorial policy, HTML sitemap, 404, `sitemap.xml`, `robots.txt`).
 
@@ -13,7 +13,7 @@ npm start       # preview public/ locally
 
 `public/` is committed, so the site can be hosted as-is:
 
-- **Vercel:** import the repo; `vercel.json` already sets `npm run build` and the `public` output folder. Add the domain `vypocetpercentsk.com` in the project settings.
+- **Vercel:** import the repo; `vercel.json` already sets `npm run build` and the `public` output folder. The domain `site.vypocetpercentsk.com` is attached; at the DNS host add a CNAME record `site` pointing to the value Vercel shows in Project → Settings → Domains. The base URL lives in `SITE.url` (`src/site.mjs`).
 - **Hostinger / any FTP host:** upload the contents of `public/` to `public_html/`.
 - **Netlify / Cloudflare Pages:** build command `npm run build`, publish directory `public`.
 
