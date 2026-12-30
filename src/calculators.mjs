@@ -149,6 +149,21 @@ export const calculators = {
         field('Počet rokov', 'n', { value: '5' }),
       h,
     ),
+  pregnancy: (h) =>
+    shell(
+      'pregnancy',
+      'Kalkulačka prírastku hmotnosti v tehotenstve',
+      'Orientačný výpočet podľa odporúčaní IOM (2009). Nenahrádza lekára.',
+      field('Výška', 'h', { value: '165', suffix: 'cm' }) +
+        field('Hmotnosť pred otehotnením', 'w0', { value: '60', suffix: 'kg' }) +
+        field('Týždeň tehotenstva', 'wk', { value: '20' }) +
+        field('Aktuálna hmotnosť (nepovinné)', 'w', { value: '', suffix: 'kg', hint: 'napr. 65' }) +
+        select('Počet detí', 'n', [
+          ['1', 'jedno dieťa', true],
+          ['2', 'dvojčatá'],
+        ]),
+      h,
+    ),
   convert: (h) =>
     shell(
       'convert',

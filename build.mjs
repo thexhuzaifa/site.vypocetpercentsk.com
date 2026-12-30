@@ -114,6 +114,7 @@ ${bc.html}
       <li><a href="/#kalkulacky">Percentuálna zmena</a></li>
       <li><a href="/#kalkulacky">Kalkulačka zľavy</a></li>
       <li><a href="/kalkulacka-dph/">Kalkulačka DPH</a></li>
+      <li><a href="/clanky/prirastok-hmotnosti-v-tehotenstve/">Prírastok hmotnosti v tehotenstve</a></li>
     </ul>
   </div>
   <div class="aside-box">
@@ -180,6 +181,7 @@ function homePage(articles, assetVersion) {
       <li><a href="/kalkulacka-dph/">DPH 23 %, 19 %, 5 %</a></li>
       <li><a href="/clanky/vypocet-zlavy/">Výpočet zľavy</a></li>
       <li><a href="/clanky/percenta-vs-percentualne-body/">Percentuálny bod</a></li>
+      <li><a href="/clanky/prirastok-hmotnosti-v-tehotenstve/">Prírastok v tehotenstve</a></li>
     </ul>
   </div>
 </section>
