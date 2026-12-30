@@ -127,16 +127,14 @@ ${calc('dph', 'h2')}
 <h2>E-mailová komunikácia</h2>
 <p>Ak nám napíšete, spracúvame vašu e-mailovú adresu a obsah správy iba na to, aby sme vám mohli odpovedať. Správy uchovávame najviac 2 roky, pokiaľ si dlhšie uchovanie nevyžaduje vybavenie vašej žiadosti.</p>
 
-<h2>Cookies</h2>
-<p>Stránka v súčasnosti nepoužíva analytické ani reklamné cookies a neukladá do vášho prehliadača žiadne sledovacie údaje.</p>
-
-<h2>Reklama</h2>
-<p>V budúcnosti môžeme na stránke zobrazovať reklamu, napríklad prostredníctvom služby Google AdSense. V takom prípade budú tretie strany vrátane spoločnosti Google používať cookies na zobrazovanie reklám na základe vašich predchádzajúcich návštev tohto alebo iných webov. Pred použitím takýchto cookies vás požiadame o súhlas a túto stránku aktualizujeme. Viac informácií:</p>
+<h2>Cookies a reklama</h2>
+<p>Na stránkach s článkami zobrazujeme reklamu prostredníctvom služby Google Ad Manager spoločnosti Google. Google a jeho partneri môžu pri zobrazovaní reklám používať cookies a podobné technológie a spracúvať údaje o vašom zariadení a návštevách, napríklad na meranie reklám, obmedzenie počtu zobrazení a, ak s tým súhlasíte, na prispôsobenie reklám. Používateľom z Európskeho hospodárskeho priestoru, Spojeného kráľovstva a Švajčiarska sa prispôsobené reklamy zobrazujú iba so súhlasom. Viac informácií:</p>
 <ul>
   <li><a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">Ako Google používa údaje z webov, ktoré používajú jeho služby</a></li>
   <li><a href="https://policies.google.com/technologies/ads" rel="noopener" target="_blank">Ako Google používa cookies v reklame</a></li>
   <li><a href="https://adssettings.google.com/" rel="noopener" target="_blank">Nastavenia reklám Google</a>, kde si môžete vypnúť prispôsobené reklamy</li>
 </ul>
+<p>Samotná stránka nepoužíva vlastné analytické ani sledovacie cookies. Cookies môžete kedykoľvek vymazať alebo zablokovať v nastaveniach prehliadača.</p>
 
 <h2>Odkazy na iné weby</h2>
 <p>Články obsahujú odkazy na zdroje, napríklad úrady a inštitúcie. Za spracúvanie údajov na týchto weboch zodpovedajú ich prevádzkovatelia.</p>
@@ -193,7 +191,7 @@ ${calc('dph', 'h2')}
 <h2>Opravy chýb</h2>
 <p>Ak nájdete chybu, napíšte nám cez stránku <a href="/kontakt/">Kontakt</a>. Overenú chybu opravíme bez zbytočného odkladu.</p>
 <h2>Nezávislosť</h2>
-<p>Obsah nie je platenou reklamou. Ak by sme v budúcnosti zobrazovali reklamu, bude zreteľne oddelená od obsahu a neovplyvní, čo a ako píšeme.</p>`,
+<p>Obsah nie je platenou reklamou. Reklamy na stránke sú zreteľne označené slovom „Reklama“, sú oddelené od obsahu a neovplyvňujú, čo a ako píšeme.</p>`,
     }),
   );
 

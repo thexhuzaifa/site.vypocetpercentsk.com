@@ -52,8 +52,23 @@ function card(a) {
   </article></li>`;
 }
 
+// Google Ad Manager tags supplied by the site owner, inserted verbatim (src/ads/*.html).
+const ADS = {};
+async function loadAds() {
+  for (const name of ['before-post', 'before-article', 'after-paragraph-1']) {
+    ADS[name] = await readFile(path.join(ROOT, 'src', 'ads', `${name}.html`), 'utf8');
+  }
+}
+function adSlot(name) {
+  return `<div class="ad-slot ad-${name}"><span class="ad-label">Reklama</span>\n${ADS[name]}\n</div>`;
+}
+
 function articlePage(a, all, assetVersion) {
-  const withCalcs = a.body.replace(/\{\{calc:([a-z-]+)\}\}/g, (_, t) => calc(t, 'h3'));
+  let withCalcs = a.body.replace(/\{\{calc:([a-z-]+)\}\}/g, (_, t) => calc(t, 'h3'));
+  // After the first top-level paragraph of the article body.
+  let placed = false;
+  withCalcs = withCalcs.replace(/^<p>[\s\S]*?<\/p>/m, (m) => { placed = true; return `${m}\n${adSlot('after-paragraph-1')}`; });
+  if (!placed) throw new Error(`No top-level paragraph in ${a.slug}`);
   const { html: body, toc } = addHeadingIds(withCalcs);
   const bc = breadcrumbs([
     { name: 'Domov', path: '/' },
@@ -80,6 +95,7 @@ function articlePage(a, all, assetVersion) {
 
   const html = `<div class="container">
 ${bc.html}
+${adSlot('before-post')}
 <div class="article-layout">
 <article class="prose">
   <header class="article-header">
@@ -93,6 +109,7 @@ ${bc.html}
     </p>
     <p class="lead">${esc(a.lead)}</p>
   </header>
+  ${adSlot('before-article')}
   <details class="toc" open>
     <summary>Obsah článku</summary>
     <ol>${toc.map((t) => `<li><a href="#${t.id}">${esc(t.text)}</a></li>`).join('')}</ol>
@@ -321,6 +338,7 @@ async function main() {
   const STATIC = path.join(ROOT, 'src', 'static');
   for (const f of await readdir(STATIC)) await copyFile(path.join(STATIC, f), path.join(OUT, f));
 
+  await loadAds();
   const articles = await loadArticles();
   for (const a of articles) a.minutes = readingMinutes(a.body);
 

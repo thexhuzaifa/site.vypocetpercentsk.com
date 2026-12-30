@@ -21,7 +21,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <script>document.documentElement.classList.add('js')</script>
-<link rel="stylesheet" href="/assets/style.css?v=03fdbb7d">
+<link rel="stylesheet" href="/assets/style.css?v=14c24a80">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Ako počítať percentá v Exceli a Google Tabuľkách","description":"Vzorce na percentá v Exceli a Google Tabuľkách: podiel z celku, percentuálna zmena, pripočítanie a odpočítanie percent, DPH a formát buniek.","inLanguage":"sk-SK","datePublished":"2026-12-29","dateModified":"2026-12-29","image":"https://site.vypocetpercentsk.com/assets/og-image.png","author":{"@type":"Organization","name":"Redakcia Výpočet percent","url":"https://site.vypocetpercentsk.com/o-nas/"},"publisher":{"@type":"Organization","name":"Výpočet percent","url":"https://site.vypocetpercentsk.com","logo":{"@type":"ImageObject","url":"https://site.vypocetpercentsk.com/assets/apple-touch-icon.png"}},"mainEntityOfPage":"https://site.vypocetpercentsk.com/clanky/percenta-v-exceli/"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Domov","item":"https://site.vypocetpercentsk.com/"},{"@type":"ListItem","position":2,"name":"Články","item":"https://site.vypocetpercentsk.com/clanky/"},{"@type":"ListItem","position":3,"name":"Ako počítať percentá v Exceli a Google Tabuľkách","item":"https://site.vypocetpercentsk.com/clanky/percenta-v-exceli/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Ako v Exceli vypočítam, koľko percent je jedno číslo z druhého?","acceptedAnswer":{"@type":"Answer","text":"Vydeľte časť celkom, napríklad =A2/B2, a bunku naformátujte ako percentá."}},{"@type":"Question","name":"Ako zaokrúhlim percentá v tabuľke?","acceptedAnswer":{"@type":"Answer","text":"Najjednoduchšie je upraviť počet zobrazených desatinných miest. Ak potrebujete zaokrúhlenú hodnotu aj na ďalší výpočet, použite funkciu na zaokrúhľovanie (v anglickom Exceli ROUND)."}},{"@type":"Question","name":"Fungujú tieto vzorce aj v LibreOffice Calc?","acceptedAnswer":{"@type":"Answer","text":"Áno. Základné operácie s percentami sú rovnaké vo všetkých bežných tabuľkových procesoroch."}}]}</script>
@@ -45,6 +45,23 @@
 <main id="obsah">
 <div class="container">
 <nav class="breadcrumbs" aria-label="Omrvinková navigácia"><ol><li><a href="/">Domov</a></li><li><a href="/clanky/">Články</a></li><li aria-current="page">Ako počítať percentá v Exceli a Google Tabuľkách</li></ol></nav>
+<div class="ad-slot ad-before-post"><span class="ad-label">Reklama</span>
+<script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js" crossorigin="anonymous"></script>
+<script>
+  window.googletag = window.googletag || {cmd: []};
+  googletag.cmd.push(function() {
+    googletag.defineSlot('/23409810460/Ad_1_2027', [[336, 280], [250, 250], [300, 250]], 'div-gpt-ad-1798620504073-0').addService(googletag.pubads());
+    googletag.pubads().collapseEmptyDivs();
+    googletag.enableServices();
+  });
+</script><!-- /23409810460/Ad_1_2027 -->
+<div id='div-gpt-ad-1798620504073-0' style='min-width: 250px; min-height: 250px;'>
+  <script>
+    googletag.cmd.push(function() { googletag.display('div-gpt-ad-1798620504073-0'); });
+  </script>
+</div>
+
+</div>
 <div class="article-layout">
 <article class="prose">
   <header class="article-header">
@@ -58,6 +75,22 @@
     </p>
     <p class="lead">Tabuľkový procesor vypočíta percentá za vás, ak mu dáte správny vzorec a bunke správny formát. Tu sú vzorce, ktoré pokryjú väčšinu bežných úloh v Exceli aj v Google Tabuľkách.</p>
   </header>
+  <div class="ad-slot ad-before-article"><span class="ad-label">Reklama</span>
+<script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js" crossorigin="anonymous"></script>
+<script>
+  window.googletag = window.googletag || {cmd: []};
+  googletag.cmd.push(function() {
+    googletag.defineSlot('/23409810460/Ad_2_2027', [[250, 250], [300, 250], [336, 280]], 'div-gpt-ad-1798620587975-0').addService(googletag.pubads());
+    googletag.pubads().collapseEmptyDivs();
+    googletag.enableServices();
+  });
+</script><!-- /23409810460/Ad_2_2027 -->
+<div id='div-gpt-ad-1798620587975-0' style='min-width: 250px; min-height: 250px;'>
+  <script>
+    googletag.cmd.push(function() { googletag.display('div-gpt-ad-1798620587975-0'); });
+  </script>
+</div>
+</div>
   <details class="toc" open>
     <summary>Obsah článku</summary>
     <ol><li><a href="#ako-tabulka-chape-percenta">Ako tabuľka chápe percentá</a></li><li><a href="#podiel-z-celku">Podiel z celku</a></li><li><a href="#percentualna-zmena">Percentuálna zmena</a></li><li><a href="#pripocitanie-a-odpocitanie-percent">Pripočítanie a odpočítanie percent</a></li><li><a href="#kolko-je-x-z-cisla">Koľko je X % z čísla</a></li><li><a href="#dph-v-tabulke">DPH v tabuľke</a></li><li><a href="#caste-problemy">Časté problémy</a></li><li><a href="#caste-otazky">Časté otázky</a></li><li><a href="#zdroje">Zdroje</a></li></ol>
@@ -65,6 +98,22 @@
   
 <h2 id="ako-tabulka-chape-percenta">Ako tabuľka chápe percentá</h2>
 <p>Excel aj Google Tabuľky ukladajú percentá ako desatinné čísla. Ak do bunky napíšete <code>15%</code>, uloží sa hodnota 0,15 a zobrazí sa ako 15 %. Percentuálny formát teda iba mení zobrazenie: hodnotu vynásobí stovkou a pridá znak %.</p>
+<div class="ad-slot ad-after-paragraph-1"><span class="ad-label">Reklama</span>
+<script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js" crossorigin="anonymous"></script>
+<script>
+  window.googletag = window.googletag || {cmd: []};
+  googletag.cmd.push(function() {
+    googletag.defineSlot('/23409810460/Ad_3_2027', [[250, 250], [300, 250], [336, 280]], 'div-gpt-ad-1798620625058-0').addService(googletag.pubads());
+    googletag.pubads().collapseEmptyDivs();
+    googletag.enableServices();
+  });
+</script><!-- /23409810460/Ad_3_2027 -->
+<div id='div-gpt-ad-1798620625058-0' style='min-width: 250px; min-height: 250px;'>
+  <script>
+    googletag.cmd.push(function() { googletag.display('div-gpt-ad-1798620625058-0'); });
+  </script>
+</div>
+</div>
 <ul>
   <li><strong>Excel:</strong> na karte Domov kliknite v skupine Číslo na tlačidlo <code>%</code> (Štýl percent). Počet desatinných miest upravíte tlačidlami vedľa neho.</li>
   <li><strong>Google Tabuľky:</strong> v ponuke Formát zvoľte Číslo a potom Percentá, alebo použite tlačidlo <code>%</code> na paneli nástrojov.</li>
@@ -196,9 +245,9 @@
     </div>
   </div>
   <div class="container footer-bottom">
-    <p>© 2026 VýpočetPercent. Obsah naposledy skontrolovaný 29. decembra 2026.</p>
+    <p>© 2026 VýpočetPercent. Obsah naposledy skontrolovaný 30. decembra 2026.</p>
   </div>
 </footer>
-<script src="/assets/app.js?v=03fdbb7d" defer></script>
+<script src="/assets/app.js?v=14c24a80" defer></script>
 </body>
 </html>

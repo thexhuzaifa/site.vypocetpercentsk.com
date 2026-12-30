@@ -11,7 +11,7 @@ export const SITE = {
   email: 'kontakt@vypocetpercentsk.com',
   author: 'Redakcia Výpočet percent',
   // Date of the last content review, shown in the footer.
-  reviewed: '2026-12-29',
+  reviewed: '2026-12-30',
 };
 
 export function esc(str = '') {

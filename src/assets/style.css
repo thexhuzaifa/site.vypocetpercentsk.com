@@ -266,6 +266,10 @@ caption { caption-side: bottom; padding: .5rem .8rem; color: var(--muted); font-
 
 .page { max-width: var(--prose); padding-bottom: 3rem; }
 
+/* ---- Ad slots (Google Ad Manager) ---- */
+.ad-slot { display: flex; flex-direction: column; align-items: center; gap: .3rem; margin: 1.5rem auto; max-width: 100%; overflow: hidden; }
+.ad-label { font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+
 /* ---- Buttons ---- */
 .btn { display: inline-flex; align-items: center; gap: .4rem; min-height: 44px; padding: .6rem 1.1rem; border-radius: 10px; background: var(--brand); color: #fff; text-decoration: none; font-weight: 650; }
 @media (prefers-color-scheme: dark) { .btn { color: #0b1220; } }
