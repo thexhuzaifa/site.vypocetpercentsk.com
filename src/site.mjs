@@ -1,4 +1,8 @@
 // Shared site configuration, helpers and page layout.
+import { readFileSync } from 'node:fs';
+
+// Google tag supplied by the site owner, inserted verbatim in every <head>.
+const HEAD_TAG = readFileSync(new URL('./ads/gtm-head.html', import.meta.url), 'utf8').trim();
 
 export const SITE = {
   name: 'Výpočet percent',
@@ -133,6 +137,7 @@ export function layout(o) {
 <html lang="${SITE.lang}">
 <head>
 <meta charset="utf-8">
+${HEAD_TAG}
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(fullTitle)}</title>
 <meta name="description" content="${esc(o.description)}">

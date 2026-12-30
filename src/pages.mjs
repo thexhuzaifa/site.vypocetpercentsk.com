@@ -134,7 +134,9 @@ ${calc('dph', 'h2')}
   <li><a href="https://policies.google.com/technologies/ads" rel="noopener" target="_blank">Ako Google používa cookies v reklame</a></li>
   <li><a href="https://adssettings.google.com/" rel="noopener" target="_blank">Nastavenia reklám Google</a>, kde si môžete vypnúť prispôsobené reklamy</li>
 </ul>
-<p>Samotná stránka nepoužíva vlastné analytické ani sledovacie cookies. Cookies môžete kedykoľvek vymazať alebo zablokovať v nastaveniach prehliadača.</p>
+<h2>Analytika</h2>
+<p>Na meranie návštevnosti používame službu Google Tag Manager a Google Analytics spoločnosti Google. Tieto nástroje môžu ukladať cookies a zbierať údaje o používaní stránky, napríklad navštívené stránky, približnú polohu podľa IP adresy, typ zariadenia a prehliadača. Údaje používame iba v súhrnnej podobe na zlepšovanie obsahu. Viac informácií nájdete v <a href="https://policies.google.com/privacy" rel="noopener" target="_blank">zásadách ochrany súkromia Google</a>. Meranie Google Analytics môžete vypnúť <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener" target="_blank">doplnkom prehliadača od Google</a>.</p>
+<p>Cookies môžete kedykoľvek vymazať alebo zablokovať v nastaveniach prehliadača.</p>
 
 <h2>Odkazy na iné weby</h2>
 <p>Články obsahujú odkazy na zdroje, napríklad úrady a inštitúcie. Za spracúvanie údajov na týchto weboch zodpovedajú ich prevádzkovatelia.</p>
