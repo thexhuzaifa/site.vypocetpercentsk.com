@@ -149,6 +149,40 @@
       return result('Priemerne <strong>' + (r > 0 ? '+' : '') + fmt(r, 2) + ' % ročne</strong>',
         'Celková zmena za celé obdobie: ' + (total > 0 ? '+' : '') + fmt(total, 2) + ' %.');
     },
+    pregnancy: function (v, f) {
+      if (isNaN(v.h) || isNaN(v.w0) || v.h <= 0 || v.w0 <= 0) return null;
+      if (v.h < 100 || v.h > 230) return '<span class="result-error">Zadajte výšku v centimetroch, napríklad 165.</span>';
+      var bmi = v.w0 / Math.pow(v.h / 100, 2);
+      var cat = bmi < 18.5 ? 0 : bmi < 25 ? 1 : bmi < 30 ? 2 : 3;
+      var names = ['podváha', 'normálna hmotnosť', 'nadváha', 'obezita'];
+      var single = [[12.5, 18], [11.5, 16], [7, 11.5], [5, 9]];
+      var rates = [[0.44, 0.58], [0.35, 0.5], [0.23, 0.33], [0.17, 0.27]];
+      var twins = [null, [17, 25], [14, 23], [11, 19]];
+      var isTwins = f.n.value === '2';
+      var total = isTwins ? twins[cat] : single[cat];
+      var rows = '<div><dt>BMI pred otehotnením</dt><dd>' + fmt(bmi, 1) + ' (' + names[cat] + ')</dd></div>';
+      if (!total) {
+        rows += '<div class="total"><dt>Odporúčaný celkový prírastok</dt><dd>neurčený</dd></div>';
+        return '<dl class="result-table">' + rows + '</dl><span class="result-detail">Pre dvojčatá pri podváhe IOM odporúčanie neurčil. Cieľ si dohodnite s lekárom.</span>';
+      }
+      rows += '<div class="total"><dt>Odporúčaný celkový prírastok</dt><dd>' + fmt(total[0], 1) + ' – ' + fmt(total[1], 1) + ' kg</dd></div>';
+      if (!isTwins) {
+        var r = rates[cat];
+        rows += '<div><dt>Týždenne v 2. a 3. trimestri</dt><dd>' + fmt(r[0], 2) + ' – ' + fmt(r[1], 2) + ' kg</dd></div>';
+        var wk = Math.round(v.wk);
+        if (!isNaN(v.wk) && wk >= 1 && wk <= 42) {
+          var lo, hi;
+          if (wk <= 13) { lo = 0.5; hi = 2; }
+          else { lo = Math.min(0.5 + (wk - 13) * r[0], total[1]); hi = Math.min(2 + (wk - 13) * r[1], total[1]); }
+          rows += '<div><dt>' + (wk <= 13 ? 'Spolu za 1. trimester' : 'Orientačne do ' + wk + '. týždňa') + '</dt><dd>' + fmt(lo, 1) + ' – ' + fmt(hi, 1) + ' kg</dd></div>';
+        }
+      }
+      if (!isNaN(v.w)) {
+        var gain = v.w - v.w0;
+        rows += '<div><dt>Doteraz ste pribrali</dt><dd>' + fmt(gain, 1) + ' kg (' + fmt(gain / v.w0 * 100, 1) + ' %)</dd></div>';
+      }
+      return '<dl class="result-table">' + rows + '</dl><span class="result-detail">Orientačné hodnoty podľa IOM (2009). Váš cieľ si dohodnite s lekárom alebo pôrodnou asistentkou.</span>';
+    },
     convert: function (v, f) {
       if (isNaN(v.v)) return null;
       var dec = f.unit.value === 'pct' ? v.v / 100 : f.unit.value === 'pm' ? v.v / 1000 : v.v;
