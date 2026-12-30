@@ -31,7 +31,7 @@ d.text((240, 108), 'Výpočet', font=ImageFont.truetype(BOLD, 72), fill=(17, 24,
 d.text((240 + d.textlength('Výpočet ', font=ImageFont.truetype(BOLD, 72)), 108), 'percent', font=ImageFont.truetype(BOLD, 72), fill=BLUE)
 d.text((90, 290), 'Kalkulačky a návody na počítanie percent', font=ImageFont.truetype(BOLD, 44), fill=(17, 24, 39))
 d.text((90, 370), 'Percentá z čísla · zmena v % · zľavy · DPH 23 %, 19 %, 5 % · úroky', font=ImageFont.truetype(REG, 29), fill=(55, 65, 81))
-d.text((90, 520), 'vypocetpercentsk.com', font=ImageFont.truetype(BOLD, 36), fill=BLUE)
+d.text((90, 520), 'site.vypocetpercentsk.com', font=ImageFont.truetype(BOLD, 36), fill=BLUE)
 img.save(os.path.join(OUT, 'og-image.png'), optimize=True)
 
 # Apple touch icon 180x180

@@ -113,7 +113,7 @@ ${calc('dph', 'h2')}
       assetVersion,
       content: `<h1>Ochrana osobných údajov a cookies</h1>
 <p class="muted">Platné od ${updated}.</p>
-<p>Táto stránka vysvetľuje, aké údaje sa spracúvajú pri návšteve webu vypocetpercentsk.com, na aký účel a aké máte práva podľa nariadenia Európskeho parlamentu a Rady (EÚ) 2016/679 (GDPR) a zákona č. 18/2018 Z. z. o ochrane osobných údajov.</p>
+<p>Táto stránka vysvetľuje, aké údaje sa spracúvajú pri návšteve webu site.vypocetpercentsk.com, na aký účel a aké máte práva podľa nariadenia Európskeho parlamentu a Rady (EÚ) 2016/679 (GDPR) a zákona č. 18/2018 Z. z. o ochrane osobných údajov.</p>
 
 <h2>Prevádzkovateľ</h2>
 <p>Prevádzkovateľom webu je jeho vlastník. V otázkach ochrany osobných údajov nás kontaktujte e-mailom na <a href="mailto:${SITE.email}">${SITE.email}</a>.</p>
@@ -160,7 +160,7 @@ ${calc('dph', 'h2')}
       content: `<h1>Podmienky používania</h1>
 <p class="muted">Platné od ${updated}.</p>
 <h2>Charakter obsahu</h2>
-<p>Kalkulačky a články na webe vypocetpercentsk.com majú informatívny a vzdelávací charakter. Snažíme sa, aby boli presné a aktuálne, no nezaručujeme, že sú bez chýb a že sa hodia na každý konkrétny prípad.</p>
+<p>Kalkulačky a články na webe site.vypocetpercentsk.com majú informatívny a vzdelávací charakter. Snažíme sa, aby boli presné a aktuálne, no nezaručujeme, že sú bez chýb a že sa hodia na každý konkrétny prípad.</p>
 <h2>Zodpovednosť</h2>
 <p>Výsledky kalkulačiek sú orientačné. Pri daňových, účtovných, právnych a finančných rozhodnutiach sa riaďte platnými predpismi, dokladmi a radou odborníka. Za škody vzniknuté použitím obsahu nezodpovedáme v rozsahu, v akom to dovoľujú právne predpisy.</p>
 <h2>Autorské práva</h2>

@@ -3,7 +3,7 @@
 export const SITE = {
   name: 'Výpočet percent',
   shortName: 'VýpočetPercent',
-  url: 'https://vypocetpercentsk.com',
+  url: 'https://site.vypocetpercentsk.com',
   lang: 'sk',
   locale: 'sk_SK',
   description:

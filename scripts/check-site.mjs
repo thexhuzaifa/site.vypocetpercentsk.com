@@ -4,6 +4,7 @@ import { readdir, readFile, stat } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+const BASE = 'https://site.vypocetpercentsk.com';
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'public');
 const problems = [];
 let pages = 0, links = 0;
@@ -40,7 +41,7 @@ for (const f of files) {
     titles.set(title, rel);
   }
   if (!desc || desc.length < 70 || desc.length > 170) problems.push(`${rel}: description length ${desc?.length}`);
-  if (!rel.includes('404') && !html.includes(`<link rel="canonical" href="https://vypocetpercentsk.com${rel}">`)) problems.push(`${rel}: canonical`);
+  if (!rel.includes('404') && !html.includes(`<link rel="canonical" href="${BASE}${rel}">`)) problems.push(`${rel}: canonical`);
   const h1 = (html.match(/<h1[\s>]/g) || []).length;
   if (h1 !== 1) problems.push(`${rel}: ${h1} h1`);
   for (const img of html.match(/<img [^>]*>/g) || []) if (!/ alt="[^"]+"/.test(img)) problems.push(`${rel}: img without alt`);
@@ -62,7 +63,7 @@ for (const f of files) {
   }
 }
 const sitemap = await readFile(path.join(ROOT, 'sitemap.xml'), 'utf8');
-for (const m of sitemap.matchAll(/<loc>https:\/\/vypocetpercentsk\.com([^<]*)<\/loc>/g)) {
+for (const m of sitemap.matchAll(new RegExp('<loc>' + BASE.replace(/\./g, '\\.') + '([^<]*)</loc>', 'g'))) {
   if (!(await exists(m[1]))) problems.push(`sitemap: ${m[1]} missing`);
 }
 if (problems.length) {
