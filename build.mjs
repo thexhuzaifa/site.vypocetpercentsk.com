@@ -315,6 +315,9 @@ async function main() {
     await copyFile(path.join(ASSETS, f), path.join(OUT, 'assets', f));
   }
   await copyFile(path.join(ASSETS, 'favicon.svg'), path.join(OUT, 'favicon.svg'));
+  // Files served from the site root as-is (e.g. ads.txt).
+  const STATIC = path.join(ROOT, 'src', 'static');
+  for (const f of await readdir(STATIC)) await copyFile(path.join(STATIC, f), path.join(OUT, f));
 
   const articles = await loadArticles();
   for (const a of articles) a.minutes = readingMinutes(a.body);
